@@ -1,0 +1,135 @@
+[
+  {
+    "id": "cnv-001",
+    "title": "FC-1014 – Cable overheating warning",
+    "participantIds": [
+      "u-c07",
+      "u-t07",
+      "u-m01"
+    ],
+    "createdBy": "u-m01",
+    "ticketId": "tkt-014"
+  },
+  {
+    "id": "cnv-002",
+    "title": "FC-1016 – Inverter not starting after sunrise",
+    "participantIds": [
+      "u-c01",
+      "u-t01",
+      "u-m01"
+    ],
+    "createdBy": "u-m01",
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "cnv-003",
+    "title": "FC-1017 – No data on monitoring portal",
+    "participantIds": [
+      "u-c05",
+      "u-t05",
+      "u-m02"
+    ],
+    "createdBy": "u-m02",
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "cnv-004",
+    "title": "FC-1018 – State-of-charge stuck at 100%",
+    "participantIds": [
+      "u-c04",
+      "u-t04",
+      "u-s01"
+    ],
+    "createdBy": "u-s01",
+    "ticketId": "tkt-018"
+  },
+  {
+    "id": "cnv-005",
+    "title": "FC-1019 – Charger contactor clicks, no charge",
+    "participantIds": [
+      "u-c06",
+      "u-t06",
+      "u-a02"
+    ],
+    "createdBy": "u-a02",
+    "ticketId": "tkt-019"
+  },
+  {
+    "id": "cnv-006",
+    "title": "FC-1020 – Thermal derating in cold-room plant",
+    "participantIds": [
+      "u-c07",
+      "u-t02",
+      "u-m01"
+    ],
+    "createdBy": "u-m01",
+    "ticketId": "tkt-020"
+  },
+  {
+    "id": "cnv-007",
+    "title": "FC-1021 – String 2 below expected yield",
+    "participantIds": [
+      "u-c03",
+      "u-t03",
+      "u-s01"
+    ],
+    "createdBy": "u-s01",
+    "ticketId": "tkt-021"
+  },
+  {
+    "id": "cnv-008",
+    "title": "FC-1022 – Display module blank",
+    "participantIds": [
+      "u-c02",
+      "u-t01",
+      "u-m01"
+    ],
+    "createdBy": "u-m01",
+    "ticketId": "tkt-022"
+  },
+  {
+    "id": "cnv-009",
+    "title": "FC-1024 – AC surge protector tripped",
+    "participantIds": [
+      "u-a02",
+      "u-t05",
+      "u-s01"
+    ],
+    "createdBy": "u-s01",
+    "ticketId": "tkt-024"
+  },
+  {
+    "id": "cnv-010",
+    "title": "FC-1026 – Inverter fan noise",
+    "participantIds": [
+      "u-c05",
+      "u-t07",
+      "u-m02"
+    ],
+    "createdBy": "u-m02",
+    "ticketId": "tkt-026"
+  },
+  {
+    "id": "cnv-011",
+    "title": "FC-1028 – Battery module swelling suspected",
+    "participantIds": [
+      "u-c04",
+      "u-m02"
+    ],
+    "createdBy": "u-m02",
+    "ticketId": "tkt-028"
+  },
+  {
+    "id": "cnv-012",
+    "title": "West region coordination",
+    "participantIds": [
+      "u-m01",
+      "u-s01",
+      "u-t01",
+      "u-t02",
+      "u-t07"
+    ],
+    "createdBy": "u-m01",
+    "ticketId": null
+  }
+]

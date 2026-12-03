@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cat-inverter",
+    "name": "Inverter fault",
+    "iconKey": "bolt",
+    "active": true
+  },
+  {
+    "id": "cat-comm",
+    "name": "Monitoring & communication",
+    "iconKey": "wifi",
+    "active": true
+  },
+  {
+    "id": "cat-battery",
+    "name": "Battery storage",
+    "iconKey": "battery",
+    "active": true
+  },
+  {
+    "id": "cat-ev",
+    "name": "EV charging",
+    "iconKey": "ev",
+    "active": true
+  },
+  {
+    "id": "cat-maint",
+    "name": "Preventive maintenance",
+    "iconKey": "build",
+    "active": true
+  },
+  {
+    "id": "cat-install",
+    "name": "Installation & commissioning",
+    "iconKey": "install",
+    "active": true
+  }
+]

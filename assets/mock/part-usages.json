@@ -1,0 +1,167 @@
+[
+  {
+    "id": "use-001",
+    "ticketId": "tkt-001",
+    "partId": "prt-001",
+    "quantity": 2,
+    "unit": "pcs",
+    "unitPricePaise": 45000,
+    "addedBy": "u-t01",
+    "at": "2026-11-05T00:30:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-002",
+    "ticketId": "tkt-002",
+    "partId": "prt-018",
+    "quantity": 2,
+    "unit": "pcs",
+    "unitPricePaise": 42000,
+    "addedBy": "u-t02",
+    "at": "2026-11-07T07:10:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-003",
+    "ticketId": "tkt-004",
+    "partId": "prt-012",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 1850000,
+    "addedBy": "u-t04",
+    "at": "2026-11-08T16:30:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-004",
+    "ticketId": "tkt-005",
+    "partId": "prt-019",
+    "quantity": 1,
+    "unit": "tube",
+    "unitPricePaise": 18000,
+    "addedBy": "u-t05",
+    "at": "2026-11-10T15:50:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-005",
+    "ticketId": "tkt-006",
+    "partId": "prt-003",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 640000,
+    "addedBy": "u-t01",
+    "at": "2026-11-11T01:50:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-006",
+    "ticketId": "tkt-007",
+    "partId": "prt-014",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 920000,
+    "addedBy": "u-t06",
+    "at": "2026-11-13T06:30:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-007",
+    "ticketId": "tkt-008",
+    "partId": "prt-005",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 1120000,
+    "addedBy": "u-t02",
+    "at": "2026-11-12T19:10:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-008",
+    "ticketId": "tkt-011",
+    "partId": "prt-012",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 1850000,
+    "addedBy": "u-t04",
+    "at": "2026-11-17T13:10:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-009",
+    "ticketId": "tkt-012",
+    "partId": "prt-018",
+    "quantity": 4,
+    "unit": "pcs",
+    "unitPricePaise": 42000,
+    "addedBy": "u-t06",
+    "at": "2026-11-19T05:50:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-010",
+    "ticketId": "tkt-013",
+    "partId": "prt-007",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 520000,
+    "addedBy": "u-t01",
+    "at": "2026-11-19T14:30:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-011",
+    "ticketId": "tkt-014",
+    "partId": "prt-013",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 640000,
+    "addedBy": "u-t07",
+    "at": "2026-11-20T07:10:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-012",
+    "ticketId": "tkt-016",
+    "partId": "prt-004",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 4850000,
+    "addedBy": "u-t01",
+    "at": "2026-12-02T17:55:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  },
+  {
+    "id": "use-013",
+    "ticketId": "tkt-017",
+    "partId": "prt-008",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 380000,
+    "addedBy": "u-t05",
+    "at": "2026-12-03T01:04:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-014",
+    "ticketId": "tkt-019",
+    "partId": "prt-013",
+    "quantity": 1,
+    "unit": "pcs",
+    "unitPricePaise": 640000,
+    "addedBy": "u-t06",
+    "at": "2026-12-02T21:43:00.000",
+    "remarks": "Fitted and tested."
+  },
+  {
+    "id": "use-015",
+    "ticketId": "tkt-020",
+    "partId": "prt-003",
+    "quantity": 2,
+    "unit": "pcs",
+    "unitPricePaise": 640000,
+    "addedBy": "u-t02",
+    "at": "2026-12-03T03:51:00.000",
+    "remarks": "Replaced faulty unit; old part tagged for return."
+  }
+]

@@ -1,0 +1,650 @@
+[
+  {
+    "id": "log-001",
+    "ticketId": "tkt-001",
+    "technicianId": "u-t01",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-04T23:55:00.000"
+  },
+  {
+    "id": "log-002",
+    "ticketId": "tkt-001",
+    "technicianId": "u-t01",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-11-05T00:10:00.000"
+  },
+  {
+    "id": "log-003",
+    "ticketId": "tkt-001",
+    "technicianId": "u-t01",
+    "kind": "repair",
+    "text": "Replaced faulty component, reseated terminations and cleared fault history.",
+    "at": "2026-11-05T00:25:00.000"
+  },
+  {
+    "id": "log-004",
+    "ticketId": "tkt-001",
+    "technicianId": "u-t01",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-05T00:40:00.000"
+  },
+  {
+    "id": "log-005",
+    "ticketId": "tkt-002",
+    "technicianId": "u-t02",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-07T06:35:00.000"
+  },
+  {
+    "id": "log-006",
+    "ticketId": "tkt-002",
+    "technicianId": "u-t02",
+    "kind": "diagnosis",
+    "text": "Thermal scan shows no hotspots; filters clogged, torque on terminals within spec.",
+    "at": "2026-11-07T06:50:00.000"
+  },
+  {
+    "id": "log-007",
+    "ticketId": "tkt-002",
+    "technicianId": "u-t02",
+    "kind": "repair",
+    "text": "Cleaned filters and cooling path, re-torqued terminals and updated firmware.",
+    "at": "2026-11-07T07:05:00.000"
+  },
+  {
+    "id": "log-008",
+    "ticketId": "tkt-002",
+    "technicianId": "u-t02",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-07T07:20:00.000"
+  },
+  {
+    "id": "log-009",
+    "ticketId": "tkt-003",
+    "technicianId": "u-t03",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-07T19:15:00.000"
+  },
+  {
+    "id": "log-010",
+    "ticketId": "tkt-003",
+    "technicianId": "u-t03",
+    "kind": "diagnosis",
+    "text": "Logger heartbeat missing; router rebooted by site IT, logger firmware outdated.",
+    "at": "2026-11-07T19:30:00.000"
+  },
+  {
+    "id": "log-011",
+    "ticketId": "tkt-003",
+    "technicianId": "u-t03",
+    "kind": "repair",
+    "text": "Re-provisioned datalogger, updated firmware and verified portal data flow.",
+    "at": "2026-11-07T19:45:00.000"
+  },
+  {
+    "id": "log-012",
+    "ticketId": "tkt-003",
+    "technicianId": "u-t03",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-07T20:00:00.000"
+  },
+  {
+    "id": "log-013",
+    "ticketId": "tkt-004",
+    "technicianId": "u-t04",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-08T15:55:00.000"
+  },
+  {
+    "id": "log-014",
+    "ticketId": "tkt-004",
+    "technicianId": "u-t04",
+    "kind": "diagnosis",
+    "text": "BMS reports intermittent CAN timeouts; cell voltages balanced.",
+    "at": "2026-11-08T16:10:00.000"
+  },
+  {
+    "id": "log-015",
+    "ticketId": "tkt-004",
+    "technicianId": "u-t04",
+    "kind": "repair",
+    "text": "Re-seated CAN harness, updated BMS firmware and recalibrated state-of-charge.",
+    "at": "2026-11-08T16:25:00.000"
+  },
+  {
+    "id": "log-016",
+    "ticketId": "tkt-004",
+    "technicianId": "u-t04",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-08T16:40:00.000"
+  },
+  {
+    "id": "log-017",
+    "ticketId": "tkt-005",
+    "technicianId": "u-t05",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-10T15:15:00.000"
+  },
+  {
+    "id": "log-018",
+    "ticketId": "tkt-005",
+    "technicianId": "u-t05",
+    "kind": "diagnosis",
+    "text": "Thermal scan shows no hotspots; filters clogged, torque on terminals within spec.",
+    "at": "2026-11-10T15:30:00.000"
+  },
+  {
+    "id": "log-019",
+    "ticketId": "tkt-005",
+    "technicianId": "u-t05",
+    "kind": "repair",
+    "text": "Cleaned filters and cooling path, re-torqued terminals and updated firmware.",
+    "at": "2026-11-10T15:45:00.000"
+  },
+  {
+    "id": "log-020",
+    "ticketId": "tkt-005",
+    "technicianId": "u-t05",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-10T16:00:00.000"
+  },
+  {
+    "id": "log-021",
+    "ticketId": "tkt-006",
+    "technicianId": "u-t01",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-11T01:15:00.000"
+  },
+  {
+    "id": "log-022",
+    "ticketId": "tkt-006",
+    "technicianId": "u-t01",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-11-11T01:30:00.000"
+  },
+  {
+    "id": "log-023",
+    "ticketId": "tkt-006",
+    "technicianId": "u-t01",
+    "kind": "repair",
+    "text": "Replaced faulty component, reseated terminations and cleared fault history.",
+    "at": "2026-11-11T01:45:00.000"
+  },
+  {
+    "id": "log-024",
+    "ticketId": "tkt-006",
+    "technicianId": "u-t01",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-11T02:00:00.000"
+  },
+  {
+    "id": "log-025",
+    "ticketId": "tkt-007",
+    "technicianId": "u-t06",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-13T05:55:00.000"
+  },
+  {
+    "id": "log-026",
+    "ticketId": "tkt-007",
+    "technicianId": "u-t06",
+    "kind": "diagnosis",
+    "text": "Charger fails to close contactor; RFID reader responds normally.",
+    "at": "2026-11-13T06:10:00.000"
+  },
+  {
+    "id": "log-027",
+    "ticketId": "tkt-007",
+    "technicianId": "u-t06",
+    "kind": "repair",
+    "text": "Replaced contactor, updated charger firmware and ran test sessions.",
+    "at": "2026-11-13T06:25:00.000"
+  },
+  {
+    "id": "log-028",
+    "ticketId": "tkt-007",
+    "technicianId": "u-t06",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-13T06:40:00.000"
+  },
+  {
+    "id": "log-029",
+    "ticketId": "tkt-008",
+    "technicianId": "u-t02",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-12T18:35:00.000"
+  },
+  {
+    "id": "log-030",
+    "ticketId": "tkt-008",
+    "technicianId": "u-t02",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-11-12T18:50:00.000"
+  },
+  {
+    "id": "log-031",
+    "ticketId": "tkt-008",
+    "technicianId": "u-t02",
+    "kind": "repair",
+    "text": "Replaced faulty component, reseated terminations and cleared fault history.",
+    "at": "2026-11-12T19:05:00.000"
+  },
+  {
+    "id": "log-032",
+    "ticketId": "tkt-008",
+    "technicianId": "u-t02",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-12T19:20:00.000"
+  },
+  {
+    "id": "log-033",
+    "ticketId": "tkt-009",
+    "technicianId": "u-t03",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-15T07:15:00.000"
+  },
+  {
+    "id": "log-034",
+    "ticketId": "tkt-009",
+    "technicianId": "u-t03",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-11-15T07:30:00.000"
+  },
+  {
+    "id": "log-035",
+    "ticketId": "tkt-009",
+    "technicianId": "u-t03",
+    "kind": "repair",
+    "text": "Replaced faulty component, reseated terminations and cleared fault history.",
+    "at": "2026-11-15T07:45:00.000"
+  },
+  {
+    "id": "log-036",
+    "ticketId": "tkt-009",
+    "technicianId": "u-t03",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-15T08:00:00.000"
+  },
+  {
+    "id": "log-037",
+    "ticketId": "tkt-010",
+    "technicianId": "u-t05",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-17T19:55:00.000"
+  },
+  {
+    "id": "log-038",
+    "ticketId": "tkt-010",
+    "technicianId": "u-t05",
+    "kind": "diagnosis",
+    "text": "Logger heartbeat missing; router rebooted by site IT, logger firmware outdated.",
+    "at": "2026-11-17T20:10:00.000"
+  },
+  {
+    "id": "log-039",
+    "ticketId": "tkt-010",
+    "technicianId": "u-t05",
+    "kind": "repair",
+    "text": "Re-provisioned datalogger, updated firmware and verified portal data flow.",
+    "at": "2026-11-17T20:25:00.000"
+  },
+  {
+    "id": "log-040",
+    "ticketId": "tkt-010",
+    "technicianId": "u-t05",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-17T20:40:00.000"
+  },
+  {
+    "id": "log-041",
+    "ticketId": "tkt-011",
+    "technicianId": "u-t04",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-17T12:35:00.000"
+  },
+  {
+    "id": "log-042",
+    "ticketId": "tkt-011",
+    "technicianId": "u-t04",
+    "kind": "diagnosis",
+    "text": "BMS reports intermittent CAN timeouts; cell voltages balanced.",
+    "at": "2026-11-17T12:50:00.000"
+  },
+  {
+    "id": "log-043",
+    "ticketId": "tkt-011",
+    "technicianId": "u-t04",
+    "kind": "repair",
+    "text": "Re-seated CAN harness, updated BMS firmware and recalibrated state-of-charge.",
+    "at": "2026-11-17T13:05:00.000"
+  },
+  {
+    "id": "log-044",
+    "ticketId": "tkt-011",
+    "technicianId": "u-t04",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-17T13:20:00.000"
+  },
+  {
+    "id": "log-045",
+    "ticketId": "tkt-012",
+    "technicianId": "u-t06",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-19T05:15:00.000"
+  },
+  {
+    "id": "log-046",
+    "ticketId": "tkt-012",
+    "technicianId": "u-t06",
+    "kind": "diagnosis",
+    "text": "Thermal scan shows no hotspots; filters clogged, torque on terminals within spec.",
+    "at": "2026-11-19T05:30:00.000"
+  },
+  {
+    "id": "log-047",
+    "ticketId": "tkt-012",
+    "technicianId": "u-t06",
+    "kind": "repair",
+    "text": "Cleaned filters and cooling path, re-torqued terminals and updated firmware.",
+    "at": "2026-11-19T05:45:00.000"
+  },
+  {
+    "id": "log-048",
+    "ticketId": "tkt-012",
+    "technicianId": "u-t06",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-19T06:00:00.000"
+  },
+  {
+    "id": "log-049",
+    "ticketId": "tkt-013",
+    "technicianId": "u-t01",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-19T13:55:00.000"
+  },
+  {
+    "id": "log-050",
+    "ticketId": "tkt-013",
+    "technicianId": "u-t01",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-11-19T14:10:00.000"
+  },
+  {
+    "id": "log-051",
+    "ticketId": "tkt-013",
+    "technicianId": "u-t01",
+    "kind": "repair",
+    "text": "Replaced faulty component, reseated terminations and cleared fault history.",
+    "at": "2026-11-19T14:25:00.000"
+  },
+  {
+    "id": "log-052",
+    "ticketId": "tkt-013",
+    "technicianId": "u-t01",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-19T14:40:00.000"
+  },
+  {
+    "id": "log-053",
+    "ticketId": "tkt-014",
+    "technicianId": "u-t07",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-20T06:35:00.000"
+  },
+  {
+    "id": "log-054",
+    "ticketId": "tkt-014",
+    "technicianId": "u-t07",
+    "kind": "diagnosis",
+    "text": "Charger fails to close contactor; RFID reader responds normally.",
+    "at": "2026-11-20T06:50:00.000"
+  },
+  {
+    "id": "log-055",
+    "ticketId": "tkt-014",
+    "technicianId": "u-t07",
+    "kind": "repair",
+    "text": "Replaced contactor, updated charger firmware and ran test sessions.",
+    "at": "2026-11-20T07:05:00.000"
+  },
+  {
+    "id": "log-056",
+    "ticketId": "tkt-014",
+    "technicianId": "u-t07",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-20T07:20:00.000"
+  },
+  {
+    "id": "log-057",
+    "ticketId": "tkt-015",
+    "technicianId": "u-t02",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-11-22T19:15:00.000"
+  },
+  {
+    "id": "log-058",
+    "ticketId": "tkt-015",
+    "technicianId": "u-t02",
+    "kind": "diagnosis",
+    "text": "All strings tested; insulation resistance and Voc readings within commissioning limits.",
+    "at": "2026-11-22T19:30:00.000"
+  },
+  {
+    "id": "log-059",
+    "ticketId": "tkt-015",
+    "technicianId": "u-t02",
+    "kind": "repair",
+    "text": "Commissioned inverter, configured monitoring and trained site staff.",
+    "at": "2026-11-22T19:45:00.000"
+  },
+  {
+    "id": "log-060",
+    "ticketId": "tkt-015",
+    "technicianId": "u-t02",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-11-22T20:00:00.000"
+  },
+  {
+    "id": "log-061",
+    "ticketId": "tkt-016",
+    "technicianId": "u-t01",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-02T17:20:00.000"
+  },
+  {
+    "id": "log-062",
+    "ticketId": "tkt-016",
+    "technicianId": "u-t01",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-12-02T17:35:00.000"
+  },
+  {
+    "id": "log-063",
+    "ticketId": "tkt-016",
+    "technicianId": "u-t01",
+    "kind": "repair",
+    "text": "Replaced faulty component, reseated terminations and cleared fault history.",
+    "at": "2026-12-02T17:50:00.000"
+  },
+  {
+    "id": "log-064",
+    "ticketId": "tkt-016",
+    "technicianId": "u-t01",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-12-02T18:05:00.000"
+  },
+  {
+    "id": "log-065",
+    "ticketId": "tkt-017",
+    "technicianId": "u-t05",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-03T00:29:00.000"
+  },
+  {
+    "id": "log-066",
+    "ticketId": "tkt-017",
+    "technicianId": "u-t05",
+    "kind": "diagnosis",
+    "text": "Logger heartbeat missing; router rebooted by site IT, logger firmware outdated.",
+    "at": "2026-12-03T00:44:00.000"
+  },
+  {
+    "id": "log-067",
+    "ticketId": "tkt-017",
+    "technicianId": "u-t05",
+    "kind": "repair",
+    "text": "Re-provisioned datalogger, updated firmware and verified portal data flow.",
+    "at": "2026-12-03T00:59:00.000"
+  },
+  {
+    "id": "log-068",
+    "ticketId": "tkt-017",
+    "technicianId": "u-t05",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-12-03T01:14:00.000"
+  },
+  {
+    "id": "log-069",
+    "ticketId": "tkt-018",
+    "technicianId": "u-t04",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-02T23:58:00.000"
+  },
+  {
+    "id": "log-070",
+    "ticketId": "tkt-018",
+    "technicianId": "u-t04",
+    "kind": "diagnosis",
+    "text": "BMS reports intermittent CAN timeouts; cell voltages balanced.",
+    "at": "2026-12-03T00:13:00.000"
+  },
+  {
+    "id": "log-071",
+    "ticketId": "tkt-018",
+    "technicianId": "u-t04",
+    "kind": "note",
+    "text": "Replacement part not in van stock – requested from warehouse (RMA raised).",
+    "at": "2026-12-03T00:28:00.000"
+  },
+  {
+    "id": "log-072",
+    "ticketId": "tkt-019",
+    "technicianId": "u-t06",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-02T21:08:00.000"
+  },
+  {
+    "id": "log-073",
+    "ticketId": "tkt-019",
+    "technicianId": "u-t06",
+    "kind": "diagnosis",
+    "text": "Charger fails to close contactor; RFID reader responds normally.",
+    "at": "2026-12-02T21:23:00.000"
+  },
+  {
+    "id": "log-074",
+    "ticketId": "tkt-019",
+    "technicianId": "u-t06",
+    "kind": "repair",
+    "text": "Replaced contactor, updated charger firmware and ran test sessions.",
+    "at": "2026-12-02T21:38:00.000"
+  },
+  {
+    "id": "log-075",
+    "ticketId": "tkt-019",
+    "technicianId": "u-t06",
+    "kind": "test",
+    "text": "Ran 30-minute stability test under load – no alarms, output normal.",
+    "at": "2026-12-02T21:53:00.000"
+  },
+  {
+    "id": "log-076",
+    "ticketId": "tkt-020",
+    "technicianId": "u-t02",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-03T03:16:00.000"
+  },
+  {
+    "id": "log-077",
+    "ticketId": "tkt-020",
+    "technicianId": "u-t02",
+    "kind": "diagnosis",
+    "text": "Event log shows repeated protection trips; string voltages within limits, suspect control/sensing hardware.",
+    "at": "2026-12-03T03:31:00.000"
+  },
+  {
+    "id": "log-078",
+    "ticketId": "tkt-020",
+    "technicianId": "u-t02",
+    "kind": "note",
+    "text": "Customer informed of findings; continuing with the repair.",
+    "at": "2026-12-03T03:46:00.000"
+  },
+  {
+    "id": "log-079",
+    "ticketId": "tkt-021",
+    "technicianId": "u-t03",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-03T07:52:00.000"
+  },
+  {
+    "id": "log-080",
+    "ticketId": "tkt-021",
+    "technicianId": "u-t03",
+    "kind": "note",
+    "text": "Site contact escorted the team to the plant room; permits checked.",
+    "at": "2026-12-03T08:07:00.000"
+  },
+  {
+    "id": "log-081",
+    "ticketId": "tkt-026",
+    "technicianId": "u-t07",
+    "kind": "inspection",
+    "text": "Visual inspection of enclosure, DC/AC terminations and cabling – no physical damage.",
+    "at": "2026-12-03T07:57:00.000"
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "cal-001",
+    "meetingId": "FCM-0001",
+    "ticketId": "tkt-018",
+    "requestedBy": "u-c04",
+    "hostId": "u-t04",
+    "preferredAt": "2026-12-03T07:20:00.000",
+    "status": "completed",
+    "createdAt": "2026-12-03T04:20:00.000",
+    "note": "Show the BMS error screen to the engineer.",
+    "durationSeconds": 252
+  },
+  {
+    "id": "cal-002",
+    "meetingId": "FCM-0002",
+    "ticketId": "tkt-020",
+    "requestedBy": "u-c07",
+    "hostId": "u-t02",
+    "preferredAt": "2026-12-03T15:00:00.000",
+    "status": "scheduled",
+    "createdAt": "2026-12-03T12:00:00.000",
+    "note": "Walk through the thermal alarm on the cold-room plant.",
+    "durationSeconds": null
+  },
+  {
+    "id": "cal-003",
+    "meetingId": "FCM-0003",
+    "ticketId": "tkt-021",
+    "requestedBy": "u-c03",
+    "hostId": null,
+    "preferredAt": "2026-12-04T11:00:00.000",
+    "status": "requested",
+    "createdAt": "2026-12-04T08:00:00.000",
+    "note": "String yield looks low – want a second opinion.",
+    "durationSeconds": null
+  },
+  {
+    "id": "cal-004",
+    "meetingId": "FCM-0004",
+    "ticketId": "tkt-016",
+    "requestedBy": "u-c01",
+    "hostId": "u-t01",
+    "preferredAt": "2026-12-02T03:00:00.000",
+    "status": "completed",
+    "createdAt": "2026-12-02T00:00:00.000",
+    "note": "Confirm the start-up behaviour after restart.",
+    "durationSeconds": 540
+  },
+  {
+    "id": "cal-005",
+    "meetingId": "FCM-0005",
+    "ticketId": "tkt-025",
+    "requestedBy": "u-c01",
+    "hostId": null,
+    "preferredAt": "2026-12-03T05:00:00.000",
+    "status": "cancelled",
+    "createdAt": "2026-12-03T02:00:00.000",
+    "note": "No longer needed – issue self-resolved.",
+    "durationSeconds": null
+  }
+]

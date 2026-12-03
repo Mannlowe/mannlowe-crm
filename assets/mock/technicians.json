@@ -1,0 +1,100 @@
+[
+  {
+    "userId": "u-t01",
+    "reportsTo": "u-m01",
+    "skills": [
+      "Inverters",
+      "Commissioning"
+    ],
+    "zone": "West – Pune",
+    "rating": 4.8,
+    "availability": "busy",
+    "mapX": 0.28,
+    "mapY": 0.58,
+    "jobsCompleted": 112
+  },
+  {
+    "userId": "u-t02",
+    "reportsTo": "u-m01",
+    "skills": [
+      "Inverters",
+      "Cold chain"
+    ],
+    "zone": "West – Ahmedabad",
+    "rating": 4.6,
+    "availability": "busy",
+    "mapX": 0.22,
+    "mapY": 0.34,
+    "jobsCompleted": 96
+  },
+  {
+    "userId": "u-t03",
+    "reportsTo": "u-m02",
+    "skills": [
+      "Inverters",
+      "Monitoring"
+    ],
+    "zone": "South – Hyderabad",
+    "rating": 4.9,
+    "availability": "busy",
+    "mapX": 0.48,
+    "mapY": 0.66,
+    "jobsCompleted": 131
+  },
+  {
+    "userId": "u-t04",
+    "reportsTo": "u-m02",
+    "skills": [
+      "Battery",
+      "BMS"
+    ],
+    "zone": "South – Bengaluru",
+    "rating": 4.5,
+    "availability": "busy",
+    "mapX": 0.42,
+    "mapY": 0.84,
+    "jobsCompleted": 88
+  },
+  {
+    "userId": "u-t05",
+    "reportsTo": "u-s01",
+    "skills": [
+      "Maintenance",
+      "Thermal scans"
+    ],
+    "zone": "South – Hyderabad",
+    "rating": 4.7,
+    "availability": "busy",
+    "mapX": 0.52,
+    "mapY": 0.62,
+    "jobsCompleted": 104
+  },
+  {
+    "userId": "u-t06",
+    "reportsTo": "u-s02",
+    "skills": [
+      "EV charging",
+      "Electrical"
+    ],
+    "zone": "North – Udaipur",
+    "rating": 4.4,
+    "availability": "busy",
+    "mapX": 0.3,
+    "mapY": 0.22,
+    "jobsCompleted": 73
+  },
+  {
+    "userId": "u-t07",
+    "reportsTo": "u-m01",
+    "skills": [
+      "EV charging",
+      "Inverters"
+    ],
+    "zone": "West – Ahmedabad",
+    "rating": 4.3,
+    "availability": "offDuty",
+    "mapX": 0.2,
+    "mapY": 0.38,
+    "jobsCompleted": 65
+  }
+]

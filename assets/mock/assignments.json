@@ -1,0 +1,292 @@
+[
+  {
+    "id": "asg-001",
+    "ticketId": "tkt-001",
+    "technicianId": "u-t01",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-11-04T08:44:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-04T12:28:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-002",
+    "ticketId": "tkt-002",
+    "technicianId": "u-t02",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-11-05T11:40:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-05T22:20:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-003",
+    "ticketId": "tkt-003",
+    "technicianId": "u-t03",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-11-06T14:12:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-06T21:24:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-004",
+    "ticketId": "tkt-004",
+    "technicianId": "u-t04",
+    "assignedBy": "u-m02",
+    "assignedAt": "2026-11-07T18:20:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-07T23:40:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-005",
+    "ticketId": "tkt-005",
+    "technicianId": "u-t05",
+    "assignedBy": "u-m02",
+    "assignedAt": "2026-11-09T03:48:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-09T12:36:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-006",
+    "ticketId": "tkt-006",
+    "technicianId": "u-t01",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-11-10T05:48:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-10T10:36:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-007",
+    "ticketId": "tkt-007",
+    "technicianId": "u-t06",
+    "assignedBy": "u-a02",
+    "assignedAt": "2026-11-11T16:20:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-12T01:40:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-008",
+    "ticketId": "tkt-008",
+    "technicianId": "u-t02",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-11-12T14:04:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-12T15:08:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-009",
+    "ticketId": "tkt-009",
+    "technicianId": "u-t03",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-11-14T02:12:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-14T09:24:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-010",
+    "ticketId": "tkt-010",
+    "technicianId": "u-t05",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-11-15T14:20:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-16T03:40:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-011",
+    "ticketId": "tkt-011",
+    "technicianId": "u-t04",
+    "assignedBy": "u-m02",
+    "assignedAt": "2026-11-16T12:52:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-16T18:44:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-012",
+    "ticketId": "tkt-012",
+    "technicianId": "u-t02",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-11-17T20:10:00.000",
+    "status": "reassigned",
+    "respondedAt": "2026-11-17T20:40:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-013",
+    "ticketId": "tkt-012",
+    "technicianId": "u-t06",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-11-17T21:00:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-18T05:00:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-014",
+    "ticketId": "tkt-013",
+    "technicianId": "u-t01",
+    "assignedBy": "u-m02",
+    "assignedAt": "2026-11-18T22:44:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-19T02:28:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-015",
+    "ticketId": "tkt-014",
+    "technicianId": "u-t07",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-11-20T02:04:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-20T03:08:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-016",
+    "ticketId": "tkt-015",
+    "technicianId": "u-t02",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-11-21T14:12:00.000",
+    "status": "completed",
+    "respondedAt": "2026-11-21T21:24:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-017",
+    "ticketId": "tkt-016",
+    "technicianId": "u-t01",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-12-01T21:49:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-02T02:38:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-018",
+    "ticketId": "tkt-017",
+    "technicianId": "u-t05",
+    "assignedBy": "u-m02",
+    "assignedAt": "2026-12-01T15:14:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-01T23:29:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-019",
+    "ticketId": "tkt-018",
+    "technicianId": "u-t04",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-12-01T13:32:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-01T22:05:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-020",
+    "ticketId": "tkt-019",
+    "technicianId": "u-t06",
+    "assignedBy": "u-a02",
+    "assignedAt": "2026-12-01T22:34:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-02T04:09:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-021",
+    "ticketId": "tkt-020",
+    "technicianId": "u-t02",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-12-02T07:48:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-02T12:36:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-022",
+    "ticketId": "tkt-021",
+    "technicianId": "u-t03",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-12-02T11:55:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-02T16:50:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-023",
+    "ticketId": "tkt-022",
+    "technicianId": "u-t01",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-12-02T19:23:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-02T23:47:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-024",
+    "ticketId": "tkt-023",
+    "technicianId": "u-t01",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-12-02T12:47:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-02T22:34:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-025",
+    "ticketId": "tkt-024",
+    "technicianId": "u-t05",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-12-02T22:34:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-03T08:08:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-026",
+    "ticketId": "tkt-025",
+    "technicianId": "u-t05",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-12-03T07:05:00.000",
+    "status": "rejected",
+    "respondedAt": "2026-12-03T07:35:00.000",
+    "reason": "Unavailable – committed to another urgent job"
+  },
+  {
+    "id": "asg-027",
+    "ticketId": "tkt-025",
+    "technicianId": "u-t01",
+    "assignedBy": "u-m01",
+    "assignedAt": "2026-12-03T07:55:00.000",
+    "status": "pending",
+    "respondedAt": null,
+    "reason": null
+  },
+  {
+    "id": "asg-028",
+    "ticketId": "tkt-026",
+    "technicianId": "u-t07",
+    "assignedBy": "u-m02",
+    "assignedAt": "2026-12-03T00:44:00.000",
+    "status": "accepted",
+    "respondedAt": "2026-12-03T02:28:00.000",
+    "reason": null
+  },
+  {
+    "id": "asg-029",
+    "ticketId": "tkt-027",
+    "technicianId": "u-t06",
+    "assignedBy": "u-s01",
+    "assignedAt": "2026-12-03T01:00:00.000",
+    "status": "rejected",
+    "respondedAt": "2026-12-03T01:25:00.000",
+    "reason": "Unavailable – committed to another urgent job"
+  }
+]

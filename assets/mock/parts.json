@@ -1,0 +1,222 @@
+[
+  {
+    "id": "prt-001",
+    "sku": "FS-DC-15A",
+    "name": "DC fuse 15A (gPV)",
+    "category": "Protection",
+    "unit": "pcs",
+    "stock": 120,
+    "reorderLevel": 30,
+    "unitPricePaise": 45000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-002",
+    "sku": "SPD-AC-T2",
+    "name": "AC surge protector Type 2",
+    "category": "Protection",
+    "unit": "pcs",
+    "stock": 40,
+    "reorderLevel": 10,
+    "unitPricePaise": 285000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-003",
+    "sku": "FAN-PVS-100",
+    "name": "Cooling fan assembly (PVS-100)",
+    "category": "Cooling",
+    "unit": "pcs",
+    "stock": 12,
+    "reorderLevel": 6,
+    "unitPricePaise": 640000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-004",
+    "sku": "CB-PVS-CTL",
+    "name": "Main control board (PVS)",
+    "category": "Electronics",
+    "unit": "pcs",
+    "stock": 6,
+    "reorderLevel": 3,
+    "unitPricePaise": 4850000,
+    "warehouse": "Hyderabad WH"
+  },
+  {
+    "id": "prt-005",
+    "sku": "SW-DC-1000",
+    "name": "DC disconnect switch 1000 V",
+    "category": "Switchgear",
+    "unit": "pcs",
+    "stock": 14,
+    "reorderLevel": 5,
+    "unitPricePaise": 1120000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-006",
+    "sku": "DSP-LCD-01",
+    "name": "LCD display module",
+    "category": "Electronics",
+    "unit": "pcs",
+    "stock": 9,
+    "reorderLevel": 4,
+    "unitPricePaise": 760000,
+    "warehouse": "Hyderabad WH"
+  },
+  {
+    "id": "prt-007",
+    "sku": "COM-RS485",
+    "name": "RS-485 communication card",
+    "category": "Communication",
+    "unit": "pcs",
+    "stock": 18,
+    "reorderLevel": 6,
+    "unitPricePaise": 520000,
+    "warehouse": "Hyderabad WH"
+  },
+  {
+    "id": "prt-008",
+    "sku": "LOG-WIFI",
+    "name": "Wi-Fi datalogger stick",
+    "category": "Communication",
+    "unit": "pcs",
+    "stock": 25,
+    "reorderLevel": 8,
+    "unitPricePaise": 380000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-009",
+    "sku": "MPPT-DRV",
+    "name": "MPPT driver board",
+    "category": "Electronics",
+    "unit": "pcs",
+    "stock": 5,
+    "reorderLevel": 3,
+    "unitPricePaise": 2250000,
+    "warehouse": "Hyderabad WH"
+  },
+  {
+    "id": "prt-010",
+    "sku": "IGBT-MOD",
+    "name": "IGBT power module",
+    "category": "Power",
+    "unit": "pcs",
+    "stock": 2,
+    "reorderLevel": 2,
+    "unitPricePaise": 6200000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-011",
+    "sku": "BAT-5KWH",
+    "name": "Battery module 5 kWh",
+    "category": "Battery",
+    "unit": "pcs",
+    "stock": 2,
+    "reorderLevel": 2,
+    "unitPricePaise": 14500000,
+    "warehouse": "Bengaluru WH"
+  },
+  {
+    "id": "prt-012",
+    "sku": "BMS-CTL",
+    "name": "BMS controller unit",
+    "category": "Battery",
+    "unit": "pcs",
+    "stock": 7,
+    "reorderLevel": 3,
+    "unitPricePaise": 1850000,
+    "warehouse": "Bengaluru WH"
+  },
+  {
+    "id": "prt-013",
+    "sku": "EV-CONT-32",
+    "name": "EV charger contactor 32 A",
+    "category": "EV charging",
+    "unit": "pcs",
+    "stock": 15,
+    "reorderLevel": 5,
+    "unitPricePaise": 640000,
+    "warehouse": "Ahmedabad WH"
+  },
+  {
+    "id": "prt-014",
+    "sku": "EV-CBL-22",
+    "name": "Charging cable 22 kW Type 2",
+    "category": "EV charging",
+    "unit": "pcs",
+    "stock": 8,
+    "reorderLevel": 4,
+    "unitPricePaise": 920000,
+    "warehouse": "Ahmedabad WH"
+  },
+  {
+    "id": "prt-015",
+    "sku": "RCD-A-40",
+    "name": "RCD module Type A 40 A",
+    "category": "Protection",
+    "unit": "pcs",
+    "stock": 22,
+    "reorderLevel": 8,
+    "unitPricePaise": 410000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-016",
+    "sku": "MC4-PAIR",
+    "name": "MC4 connector pair",
+    "category": "Cabling",
+    "unit": "pair",
+    "stock": 300,
+    "reorderLevel": 100,
+    "unitPricePaise": 8500,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-017",
+    "sku": "GND-KIT",
+    "name": "Grounding kit",
+    "category": "Cabling",
+    "unit": "set",
+    "stock": 35,
+    "reorderLevel": 10,
+    "unitPricePaise": 135000,
+    "warehouse": "Ahmedabad WH"
+  },
+  {
+    "id": "prt-018",
+    "sku": "FLT-AIR",
+    "name": "Cabinet air filter",
+    "category": "Cooling",
+    "unit": "pcs",
+    "stock": 50,
+    "reorderLevel": 15,
+    "unitPricePaise": 42000,
+    "warehouse": "Pune WH"
+  },
+  {
+    "id": "prt-019",
+    "sku": "THM-PASTE",
+    "name": "Thermal paste 30 g",
+    "category": "Consumables",
+    "unit": "tube",
+    "stock": 40,
+    "reorderLevel": 10,
+    "unitPricePaise": 18000,
+    "warehouse": "Hyderabad WH"
+  },
+  {
+    "id": "prt-020",
+    "sku": "CT-METER",
+    "name": "Energy meter CT set",
+    "category": "Metering",
+    "unit": "set",
+    "stock": 11,
+    "reorderLevel": 4,
+    "unitPricePaise": 560000,
+    "warehouse": "Ahmedabad WH"
+  }
+]

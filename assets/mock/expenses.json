@@ -1,0 +1,112 @@
+[
+  {
+    "id": "exp-001",
+    "ticketId": "tkt-016",
+    "technicianId": "u-t01",
+    "category": "travel",
+    "amountPaise": 85000,
+    "note": "Fuel – Pune site run",
+    "at": "2026-12-03T05:32:00.000",
+    "status": "pending",
+    "decidedBy": null
+  },
+  {
+    "id": "exp-002",
+    "ticketId": "tkt-017",
+    "technicianId": "u-t05",
+    "category": "travel",
+    "amountPaise": 120000,
+    "note": "Cab to site",
+    "at": "2026-12-03T06:29:00.000",
+    "status": "pending",
+    "decidedBy": null
+  },
+  {
+    "id": "exp-003",
+    "ticketId": "tkt-018",
+    "technicianId": "u-t04",
+    "category": "tools",
+    "amountPaise": 240000,
+    "note": "Hired insulation tester",
+    "at": "2026-12-03T06:26:00.000",
+    "status": "pending",
+    "decidedBy": null
+  },
+  {
+    "id": "exp-004",
+    "ticketId": "tkt-019",
+    "technicianId": "u-t06",
+    "category": "consumables",
+    "amountPaise": 65000,
+    "note": "Cable ties and lugs",
+    "at": "2026-12-03T06:03:00.000",
+    "status": "approved",
+    "decidedBy": "u-a02"
+  },
+  {
+    "id": "exp-005",
+    "ticketId": "tkt-020",
+    "technicianId": "u-t02",
+    "category": "accommodation",
+    "amountPaise": 320000,
+    "note": "Overnight stay near plant",
+    "at": "2026-12-03T05:50:00.000",
+    "status": "pending",
+    "decidedBy": null
+  },
+  {
+    "id": "exp-006",
+    "ticketId": "tkt-013",
+    "technicianId": "u-t01",
+    "category": "travel",
+    "amountPaise": 90000,
+    "note": "Fuel and tolls",
+    "at": "2026-11-20T02:36:00.000",
+    "status": "approved",
+    "decidedBy": "u-m02"
+  },
+  {
+    "id": "exp-007",
+    "ticketId": "tkt-014",
+    "technicianId": "u-t07",
+    "category": "tools",
+    "amountPaise": 180000,
+    "note": "Crimping tool rental",
+    "at": "2026-11-20T08:36:00.000",
+    "status": "approved",
+    "decidedBy": "u-m01"
+  },
+  {
+    "id": "exp-008",
+    "ticketId": "tkt-008",
+    "technicianId": "u-t02",
+    "category": "travel",
+    "amountPaise": 110000,
+    "note": "Taxi to site",
+    "at": "2026-11-12T20:36:00.000",
+    "status": "approved",
+    "decidedBy": "u-m01"
+  },
+  {
+    "id": "exp-009",
+    "ticketId": "tkt-004",
+    "technicianId": "u-t04",
+    "category": "consumables",
+    "amountPaise": 45000,
+    "note": "Solder and heat-shrink",
+    "at": "2026-11-09T11:00:00.000",
+    "status": "approved",
+    "decidedBy": "u-m02"
+  },
+  {
+    "id": "exp-010",
+    "ticketId": "tkt-011",
+    "technicianId": "u-t04",
+    "category": "travel",
+    "amountPaise": 70000,
+    "note": "Auto-rickshaw fares",
+    "at": "2026-11-18T09:48:00.000",
+    "status": "rejected",
+    "decidedBy": "u-m02"
+  }
+]

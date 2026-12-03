@@ -1,0 +1,242 @@
+[
+  {
+    "id": "est-001",
+    "number": "EST-0001",
+    "ticketId": "tkt-013",
+    "orgId": "org-05",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 520000,
+      "additionalPaise": 0,
+      "taxPaise": 183600,
+      "discountPaise": 0,
+      "totalPaise": 1203600
+    },
+    "createdBy": "u-m02",
+    "createdAt": "2026-11-18T20:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-11-18T22:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-002",
+    "number": "EST-0002",
+    "ticketId": "tkt-015",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 1000000,
+      "additionalPaise": 0,
+      "taxPaise": 243000,
+      "discountPaise": 0,
+      "totalPaise": 1593000
+    },
+    "createdBy": "u-s01",
+    "createdAt": "2026-11-21T08:30:00.000",
+    "status": "rejected",
+    "decidedAt": "2026-11-21T10:00:00.000",
+    "note": "Parts cost too high – please re-quote."
+  },
+  {
+    "id": "est-003",
+    "number": "EST-0003",
+    "ticketId": "tkt-015",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 600000,
+      "additionalPaise": 0,
+      "taxPaise": 198000,
+      "discountPaise": 0,
+      "totalPaise": 1298000
+    },
+    "createdBy": "u-s01",
+    "createdAt": "2026-11-21T10:00:00.000",
+    "status": "approved",
+    "decidedAt": "2026-11-21T12:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-004",
+    "number": "EST-0004",
+    "ticketId": "tkt-016",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 4850000,
+      "additionalPaise": 0,
+      "taxPaise": 963000,
+      "discountPaise": 0,
+      "totalPaise": 6313000
+    },
+    "createdBy": "u-m01",
+    "createdAt": "2026-12-01T18:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-12-01T20:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-005",
+    "number": "EST-0005",
+    "ticketId": "tkt-017",
+    "orgId": "org-05",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 380000,
+      "additionalPaise": 0,
+      "taxPaise": 185400,
+      "discountPaise": 0,
+      "totalPaise": 1215400
+    },
+    "createdBy": "u-m02",
+    "createdAt": "2026-12-01T08:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-12-01T10:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-006",
+    "number": "EST-0006",
+    "ticketId": "tkt-018",
+    "orgId": "org-04",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 600000,
+      "additionalPaise": 0,
+      "taxPaise": 171000,
+      "discountPaise": 0,
+      "totalPaise": 1121000
+    },
+    "createdBy": "u-s01",
+    "createdAt": "2026-12-01T06:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-12-01T08:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-007",
+    "number": "EST-0007",
+    "ticketId": "tkt-019",
+    "orgId": "org-06",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 640000,
+      "additionalPaise": 0,
+      "taxPaise": 205200,
+      "discountPaise": 0,
+      "totalPaise": 1345200
+    },
+    "createdBy": "u-a02",
+    "createdAt": "2026-12-01T18:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-12-01T20:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-008",
+    "number": "EST-0008",
+    "ticketId": "tkt-020",
+    "orgId": "org-07",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 1280000,
+      "additionalPaise": 0,
+      "taxPaise": 347400,
+      "discountPaise": 0,
+      "totalPaise": 2277400
+    },
+    "createdBy": "u-m01",
+    "createdAt": "2026-12-02T04:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-12-02T06:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-009",
+    "number": "EST-0009",
+    "ticketId": "tkt-021",
+    "orgId": "org-03",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 600000,
+      "additionalPaise": 0,
+      "taxPaise": 171000,
+      "discountPaise": 0,
+      "totalPaise": 1121000
+    },
+    "createdBy": "u-s01",
+    "createdAt": "2026-12-02T08:30:00.000",
+    "status": "approved",
+    "decidedAt": "2026-12-02T10:00:00.000",
+    "note": null
+  },
+  {
+    "id": "est-010",
+    "number": "EST-0010",
+    "ticketId": "tkt-022",
+    "orgId": "org-02",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 600000,
+      "additionalPaise": 0,
+      "taxPaise": 198000,
+      "discountPaise": 0,
+      "totalPaise": 1298000
+    },
+    "createdBy": "u-m01",
+    "createdAt": "2026-12-02T16:30:00.000",
+    "status": "pending",
+    "decidedAt": null,
+    "note": null
+  },
+  {
+    "id": "est-011",
+    "number": "EST-0011",
+    "ticketId": "tkt-023",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 350000,
+      "additionalPaise": 0,
+      "taxPaise": 180000,
+      "discountPaise": 0,
+      "totalPaise": 1180000
+    },
+    "createdBy": "u-m01",
+    "createdAt": "2026-12-02T04:30:00.000",
+    "status": "pending",
+    "decidedAt": null,
+    "note": null
+  },
+  {
+    "id": "est-012",
+    "number": "EST-0012",
+    "ticketId": "tkt-024",
+    "orgId": "org-08",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 900000,
+      "additionalPaise": 0,
+      "taxPaise": 225000,
+      "discountPaise": 0,
+      "totalPaise": 1475000
+    },
+    "createdBy": "u-s01",
+    "createdAt": "2026-12-02T14:30:00.000",
+    "status": "pending",
+    "decidedAt": null,
+    "note": null
+  }
+]

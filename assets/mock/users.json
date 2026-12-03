@@ -1,0 +1,284 @@
+[
+  {
+    "id": "u-c01",
+    "name": "Ananya Rao",
+    "email": "ananya.rao@client.example",
+    "phone": "+91 98200 20000",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-01",
+    "title": "Plant Manager",
+    "address": "Flat 402, Kumar Residency, Baner, Pune 411045",
+    "photoSeed": 0,
+    "active": true
+  },
+  {
+    "id": "u-c02",
+    "name": "Vikram Shah",
+    "email": "vikram.shah@client.example",
+    "phone": "+91 98200 20001",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-02",
+    "title": "Facility Head",
+    "address": "12 Ring Road, Adajan, Surat 395009",
+    "photoSeed": 1,
+    "active": true
+  },
+  {
+    "id": "u-c03",
+    "name": "Meera Iyer",
+    "email": "meera.iyer@client.example",
+    "phone": "+91 98200 20002",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-03",
+    "title": "Operations Lead",
+    "address": "88 Wardha Road, Dharampeth, Nagpur 440010",
+    "photoSeed": 2,
+    "active": true
+  },
+  {
+    "id": "u-c04",
+    "name": "Rohan Kapoor",
+    "email": "rohan.kapoor@client.example",
+    "phone": "+91 98200 20003",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-04",
+    "title": "Engineering Manager",
+    "address": "5th Cross, Indiranagar, Bengaluru 560038",
+    "photoSeed": 3,
+    "active": true
+  },
+  {
+    "id": "u-c05",
+    "name": "Sneha Patil",
+    "email": "sneha.patil@client.example",
+    "phone": "+91 98200 20004",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-05",
+    "title": "Site Reliability Lead",
+    "address": "Plot 21, Madhapur, Hyderabad 500081",
+    "photoSeed": 4,
+    "active": true
+  },
+  {
+    "id": "u-c06",
+    "name": "Arjun Nair",
+    "email": "arjun.nair@client.example",
+    "phone": "+91 98200 20005",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-06",
+    "title": "Resort Engineer",
+    "address": "Fatehsagar Road, Udaipur 313001",
+    "photoSeed": 5,
+    "active": true
+  },
+  {
+    "id": "u-c07",
+    "name": "Kavya Menon",
+    "email": "kavya.menon@client.example",
+    "phone": "+91 98200 20006",
+    "roles": [
+      "client"
+    ],
+    "orgId": "org-07",
+    "title": "Plant Supervisor",
+    "address": "33 SG Highway, Bodakdev, Ahmedabad 380054",
+    "photoSeed": 6,
+    "active": true
+  },
+  {
+    "id": "u-m01",
+    "name": "Priya Menon",
+    "email": "priya.menon@fimer-care.example",
+    "phone": "+91 98200 20007",
+    "roles": [
+      "manager"
+    ],
+    "orgId": null,
+    "title": "Regional Service Manager – West",
+    "address": "FIMER Care Service Hub, Pune",
+    "photoSeed": 7,
+    "active": true
+  },
+  {
+    "id": "u-m02",
+    "name": "Karan Malhotra",
+    "email": "karan.malhotra@fimer-care.example",
+    "phone": "+91 98200 20008",
+    "roles": [
+      "manager",
+      "supervisor"
+    ],
+    "orgId": null,
+    "title": "Service Manager & Supervisor – South",
+    "address": "FIMER Care Service Hub, Hyderabad",
+    "photoSeed": 8,
+    "active": true
+  },
+  {
+    "id": "u-a01",
+    "name": "Rahul Verma",
+    "email": "rahul.verma@fimer-care.example",
+    "phone": "+91 98200 20009",
+    "roles": [
+      "admin"
+    ],
+    "orgId": null,
+    "title": "System Administrator",
+    "address": "FIMER Care Service Hub, Mumbai",
+    "photoSeed": 9,
+    "active": true
+  },
+  {
+    "id": "u-a02",
+    "name": "Divya Sethi",
+    "email": "divya.sethi@fimer-care.example",
+    "phone": "+91 98200 20010",
+    "roles": [
+      "admin",
+      "manager"
+    ],
+    "orgId": null,
+    "title": "Operations Admin",
+    "address": "FIMER Care Service Hub, Mumbai",
+    "photoSeed": 10,
+    "active": true
+  },
+  {
+    "id": "u-s01",
+    "name": "Neha Gupta",
+    "email": "neha.gupta@fimer-care.example",
+    "phone": "+91 98200 20011",
+    "roles": [
+      "supervisor"
+    ],
+    "orgId": null,
+    "title": "Admin Supervisor",
+    "address": "FIMER Care Service Hub, Pune",
+    "photoSeed": 11,
+    "active": true
+  },
+  {
+    "id": "u-s02",
+    "name": "Sanjay Kulkarni",
+    "email": "sanjay.kulkarni@fimer-care.example",
+    "phone": "+91 98200 20012",
+    "roles": [
+      "supervisor"
+    ],
+    "orgId": null,
+    "title": "Admin Supervisor",
+    "address": "FIMER Care Service Hub, Bengaluru",
+    "photoSeed": 12,
+    "active": true
+  },
+  {
+    "id": "u-t01",
+    "name": "Amit Desai",
+    "email": "amit.desai@fimer-care.example",
+    "phone": "+91 98200 20013",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Pune",
+    "photoSeed": 13,
+    "active": true
+  },
+  {
+    "id": "u-t02",
+    "name": "Farhan Sheikh",
+    "email": "farhan.sheikh@fimer-care.example",
+    "phone": "+91 98200 20014",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Ahmedabad",
+    "photoSeed": 14,
+    "active": true
+  },
+  {
+    "id": "u-t03",
+    "name": "Lakshmi Reddy",
+    "email": "lakshmi.reddy@fimer-care.example",
+    "phone": "+91 98200 20015",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Hyderabad",
+    "photoSeed": 15,
+    "active": true
+  },
+  {
+    "id": "u-t04",
+    "name": "Manoj Yadav",
+    "email": "manoj.yadav@fimer-care.example",
+    "phone": "+91 98200 20016",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Bengaluru",
+    "photoSeed": 16,
+    "active": true
+  },
+  {
+    "id": "u-t05",
+    "name": "Pooja Joshi",
+    "email": "pooja.joshi@fimer-care.example",
+    "phone": "+91 98200 20017",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Hyderabad",
+    "photoSeed": 17,
+    "active": true
+  },
+  {
+    "id": "u-t06",
+    "name": "Imran Qureshi",
+    "email": "imran.qureshi@fimer-care.example",
+    "phone": "+91 98200 20018",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Udaipur",
+    "photoSeed": 18,
+    "active": true
+  },
+  {
+    "id": "u-t07",
+    "name": "Deepak Rao",
+    "email": "deepak.rao@fimer-care.example",
+    "phone": "+91 98200 20019",
+    "roles": [
+      "technician"
+    ],
+    "orgId": null,
+    "title": "Field Technician",
+    "address": "FIMER Care Service Hub, Ahmedabad",
+    "photoSeed": 19,
+    "active": true
+  }
+]

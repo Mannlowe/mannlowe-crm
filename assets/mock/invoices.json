@@ -1,0 +1,272 @@
+[
+  {
+    "id": "inv-001",
+    "number": "INV-2026-0001",
+    "ticketId": "tkt-001",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 90000,
+      "additionalPaise": 0,
+      "taxPaise": 106200,
+      "discountPaise": 0,
+      "totalPaise": 696200
+    },
+    "issuedAt": "2026-11-05T15:36:00.000",
+    "dueAt": "2026-11-20T15:36:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-002",
+    "number": "INV-2026-0002",
+    "ticketId": "tkt-002",
+    "orgId": "org-02",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 84000,
+      "additionalPaise": 0,
+      "taxPaise": 132120,
+      "discountPaise": 0,
+      "totalPaise": 866120
+    },
+    "issuedAt": "2026-11-09T02:00:00.000",
+    "dueAt": "2026-11-24T02:00:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-003",
+    "number": "INV-2026-0003",
+    "ticketId": "tkt-003",
+    "orgId": "org-03",
+    "charges": {
+      "labourPaise": 750000,
+      "visitChargePaise": 50000,
+      "partsPaise": 0,
+      "additionalPaise": 0,
+      "taxPaise": 144000,
+      "discountPaise": 0,
+      "totalPaise": 944000
+    },
+    "issuedAt": "2026-11-09T00:48:00.000",
+    "dueAt": "2026-11-24T00:48:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-004",
+    "number": "INV-2026-0004",
+    "ticketId": "tkt-004",
+    "orgId": "org-04",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 1850000,
+      "additionalPaise": 0,
+      "taxPaise": 396000,
+      "discountPaise": 0,
+      "totalPaise": 2596000
+    },
+    "issuedAt": "2026-11-09T14:00:00.000",
+    "dueAt": "2026-11-24T14:00:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-005",
+    "number": "INV-2026-0005",
+    "ticketId": "tkt-005",
+    "orgId": "org-05",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 18000,
+      "additionalPaise": 0,
+      "taxPaise": 93240,
+      "discountPaise": 0,
+      "totalPaise": 611240
+    },
+    "issuedAt": "2026-11-12T03:12:00.000",
+    "dueAt": "2026-11-27T03:12:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-006",
+    "number": "INV-2026-0006",
+    "ticketId": "tkt-006",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 640000,
+      "additionalPaise": 0,
+      "taxPaise": 232200,
+      "discountPaise": 0,
+      "totalPaise": 1522200
+    },
+    "issuedAt": "2026-11-11T21:12:00.000",
+    "dueAt": "2026-11-26T21:12:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-007",
+    "number": "INV-2026-0007",
+    "ticketId": "tkt-007",
+    "orgId": "org-06",
+    "charges": {
+      "labourPaise": 750000,
+      "visitChargePaise": 50000,
+      "partsPaise": 920000,
+      "additionalPaise": 0,
+      "taxPaise": 309600,
+      "discountPaise": 0,
+      "totalPaise": 2029600
+    },
+    "issuedAt": "2026-11-14T20:00:00.000",
+    "dueAt": "2026-11-29T20:00:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-008",
+    "number": "INV-2026-0008",
+    "ticketId": "tkt-008",
+    "orgId": "org-07",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 1120000,
+      "additionalPaise": 0,
+      "taxPaise": 264600,
+      "discountPaise": 0,
+      "totalPaise": 1734600
+    },
+    "issuedAt": "2026-11-12T23:36:00.000",
+    "dueAt": "2026-11-27T23:36:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-009",
+    "number": "INV-2026-0009",
+    "ticketId": "tkt-009",
+    "orgId": "org-08",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 0,
+      "additionalPaise": 0,
+      "taxPaise": 72000,
+      "discountPaise": 100000,
+      "totalPaise": 472000
+    },
+    "issuedAt": "2026-11-16T12:48:00.000",
+    "dueAt": "2026-12-01T12:48:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-010",
+    "number": "INV-2026-0010",
+    "ticketId": "tkt-010",
+    "orgId": "org-02",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 0,
+      "additionalPaise": 0,
+      "taxPaise": 117000,
+      "discountPaise": 0,
+      "totalPaise": 767000
+    },
+    "issuedAt": "2026-11-20T02:00:00.000",
+    "dueAt": "2026-12-05T02:00:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-011",
+    "number": "INV-2026-0011",
+    "ticketId": "tkt-011",
+    "orgId": "org-04",
+    "charges": {
+      "labourPaise": 750000,
+      "visitChargePaise": 50000,
+      "partsPaise": 1850000,
+      "additionalPaise": 0,
+      "taxPaise": 477000,
+      "discountPaise": 0,
+      "totalPaise": 3127000
+    },
+    "issuedAt": "2026-11-18T12:48:00.000",
+    "dueAt": "2026-12-03T12:48:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-012",
+    "number": "INV-2026-0012",
+    "ticketId": "tkt-012",
+    "orgId": "org-03",
+    "charges": {
+      "labourPaise": 300000,
+      "visitChargePaise": 50000,
+      "partsPaise": 168000,
+      "additionalPaise": 0,
+      "taxPaise": 93240,
+      "discountPaise": 0,
+      "totalPaise": 611240
+    },
+    "issuedAt": "2026-11-20T14:00:00.000",
+    "dueAt": "2026-12-05T14:00:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-013",
+    "number": "INV-2026-0013",
+    "ticketId": "tkt-013",
+    "orgId": "org-05",
+    "charges": {
+      "labourPaise": 450000,
+      "visitChargePaise": 50000,
+      "partsPaise": 520000,
+      "additionalPaise": 0,
+      "taxPaise": 183600,
+      "discountPaise": 0,
+      "totalPaise": 1203600
+    },
+    "issuedAt": "2026-11-20T05:36:00.000",
+    "dueAt": "2026-12-05T05:36:00.000",
+    "estimateId": "est-001"
+  },
+  {
+    "id": "inv-014",
+    "number": "INV-2026-0014",
+    "ticketId": "tkt-014",
+    "orgId": "org-07",
+    "charges": {
+      "labourPaise": 600000,
+      "visitChargePaise": 50000,
+      "partsPaise": 640000,
+      "additionalPaise": 0,
+      "taxPaise": 232200,
+      "discountPaise": 0,
+      "totalPaise": 1522200
+    },
+    "issuedAt": "2026-11-20T11:36:00.000",
+    "dueAt": "2026-12-05T11:36:00.000",
+    "estimateId": null
+  },
+  {
+    "id": "inv-015",
+    "number": "INV-2026-0015",
+    "ticketId": "tkt-015",
+    "orgId": "org-01",
+    "charges": {
+      "labourPaise": 750000,
+      "visitChargePaise": 50000,
+      "partsPaise": 0,
+      "additionalPaise": 0,
+      "taxPaise": 144000,
+      "discountPaise": 0,
+      "totalPaise": 944000
+    },
+    "issuedAt": "2026-11-24T00:48:00.000",
+    "dueAt": "2026-12-09T00:48:00.000",
+    "estimateId": "est-003"
+  }
+]

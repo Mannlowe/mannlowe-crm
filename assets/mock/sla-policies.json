@@ -1,0 +1,22 @@
+[
+  {
+    "priority": "critical",
+    "responseHours": 1,
+    "resolutionHours": 12
+  },
+  {
+    "priority": "high",
+    "responseHours": 4,
+    "resolutionHours": 48
+  },
+  {
+    "priority": "medium",
+    "responseHours": 8,
+    "resolutionHours": 72
+  },
+  {
+    "priority": "low",
+    "responseHours": 24,
+    "resolutionHours": 120
+  }
+]

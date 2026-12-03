@@ -1,0 +1,642 @@
+[
+  {
+    "id": "ntf-001",
+    "userId": "u-c01",
+    "type": "ticket",
+    "title": "Ticket FC-1016 update",
+    "body": "Inverter not starting after sunrise is now pending closure.",
+    "createdAt": "2026-12-03T07:32:00.000",
+    "read": false,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-002",
+    "userId": "u-t01",
+    "type": "assignment",
+    "title": "Job FC-1016",
+    "body": "Inverter not starting after sunrise – status pending closure.",
+    "createdAt": "2026-12-03T07:32:00.000",
+    "read": false,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-003",
+    "userId": "u-m01",
+    "type": "approval",
+    "title": "Closure awaiting approval",
+    "body": "FC-1016 – Inverter not starting after sunrise",
+    "createdAt": "2026-12-03T07:32:00.000",
+    "read": true,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-004",
+    "userId": "u-c05",
+    "type": "ticket",
+    "title": "Ticket FC-1017 update",
+    "body": "No data on monitoring portal is now testing.",
+    "createdAt": "2026-12-03T08:29:00.000",
+    "read": false,
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "ntf-005",
+    "userId": "u-t05",
+    "type": "assignment",
+    "title": "Job FC-1017",
+    "body": "No data on monitoring portal – status testing.",
+    "createdAt": "2026-12-03T08:29:00.000",
+    "read": false,
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "ntf-006",
+    "userId": "u-c04",
+    "type": "ticket",
+    "title": "Ticket FC-1018 update",
+    "body": "State-of-charge stuck at 100% is now waiting for parts.",
+    "createdAt": "2026-12-03T08:26:00.000",
+    "read": true,
+    "ticketId": "tkt-018"
+  },
+  {
+    "id": "ntf-007",
+    "userId": "u-t04",
+    "type": "assignment",
+    "title": "Job FC-1018",
+    "body": "State-of-charge stuck at 100% – status waiting for parts.",
+    "createdAt": "2026-12-03T08:26:00.000",
+    "read": false,
+    "ticketId": "tkt-018"
+  },
+  {
+    "id": "ntf-008",
+    "userId": "u-c06",
+    "type": "ticket",
+    "title": "Ticket FC-1019 update",
+    "body": "Charger contactor clicks, no charge is now repair completed.",
+    "createdAt": "2026-12-03T08:03:00.000",
+    "read": false,
+    "ticketId": "tkt-019"
+  },
+  {
+    "id": "ntf-009",
+    "userId": "u-t06",
+    "type": "assignment",
+    "title": "Job FC-1019",
+    "body": "Charger contactor clicks, no charge – status repair completed.",
+    "createdAt": "2026-12-03T08:03:00.000",
+    "read": true,
+    "ticketId": "tkt-019"
+  },
+  {
+    "id": "ntf-010",
+    "userId": "u-c07",
+    "type": "ticket",
+    "title": "Ticket FC-1020 update",
+    "body": "Thermal derating in cold-room plant is now in progress.",
+    "createdAt": "2026-12-03T07:50:00.000",
+    "read": false,
+    "ticketId": "tkt-020"
+  },
+  {
+    "id": "ntf-011",
+    "userId": "u-t02",
+    "type": "assignment",
+    "title": "Job FC-1020",
+    "body": "Thermal derating in cold-room plant – status in progress.",
+    "createdAt": "2026-12-03T07:50:00.000",
+    "read": false,
+    "ticketId": "tkt-020"
+  },
+  {
+    "id": "ntf-012",
+    "userId": "u-c03",
+    "type": "ticket",
+    "title": "Ticket FC-1021 update",
+    "body": "String 2 below expected yield is now on site.",
+    "createdAt": "2026-12-03T07:37:00.000",
+    "read": true,
+    "ticketId": "tkt-021"
+  },
+  {
+    "id": "ntf-013",
+    "userId": "u-t03",
+    "type": "assignment",
+    "title": "Job FC-1021",
+    "body": "String 2 below expected yield – status on site.",
+    "createdAt": "2026-12-03T07:37:00.000",
+    "read": false,
+    "ticketId": "tkt-021"
+  },
+  {
+    "id": "ntf-014",
+    "userId": "u-c02",
+    "type": "ticket",
+    "title": "Ticket FC-1022 update",
+    "body": "Display module blank is now en route.",
+    "createdAt": "2026-12-03T08:34:00.000",
+    "read": false,
+    "ticketId": "tkt-022"
+  },
+  {
+    "id": "ntf-015",
+    "userId": "u-t01",
+    "type": "assignment",
+    "title": "Job FC-1022",
+    "body": "Display module blank – status en route.",
+    "createdAt": "2026-12-03T08:34:00.000",
+    "read": true,
+    "ticketId": "tkt-022"
+  },
+  {
+    "id": "ntf-016",
+    "userId": "u-c01",
+    "type": "ticket",
+    "title": "Ticket FC-1023 update",
+    "body": "Quarterly preventive maintenance is now scheduled.",
+    "createdAt": "2026-12-03T08:21:00.000",
+    "read": false,
+    "ticketId": "tkt-023"
+  },
+  {
+    "id": "ntf-017",
+    "userId": "u-t01",
+    "type": "assignment",
+    "title": "Job FC-1023",
+    "body": "Quarterly preventive maintenance – status scheduled.",
+    "createdAt": "2026-12-03T08:21:00.000",
+    "read": false,
+    "ticketId": "tkt-023"
+  },
+  {
+    "id": "ntf-018",
+    "userId": "u-a02",
+    "type": "ticket",
+    "title": "Ticket FC-1024 update",
+    "body": "AC surge protector tripped is now accepted.",
+    "createdAt": "2026-12-03T08:08:00.000",
+    "read": true,
+    "ticketId": "tkt-024"
+  },
+  {
+    "id": "ntf-019",
+    "userId": "u-t05",
+    "type": "assignment",
+    "title": "Job FC-1024",
+    "body": "AC surge protector tripped – status accepted.",
+    "createdAt": "2026-12-03T08:08:00.000",
+    "read": false,
+    "ticketId": "tkt-024"
+  },
+  {
+    "id": "ntf-020",
+    "userId": "u-c01",
+    "type": "ticket",
+    "title": "Ticket FC-1025 update",
+    "body": "Monitoring app shows wrong power is now assigned.",
+    "createdAt": "2026-12-03T07:55:00.000",
+    "read": false,
+    "ticketId": "tkt-025"
+  },
+  {
+    "id": "ntf-021",
+    "userId": "u-t01",
+    "type": "assignment",
+    "title": "Job FC-1025",
+    "body": "Monitoring app shows wrong power – status assigned.",
+    "createdAt": "2026-12-03T07:55:00.000",
+    "read": true,
+    "ticketId": "tkt-025"
+  },
+  {
+    "id": "ntf-022",
+    "userId": "u-c05",
+    "type": "ticket",
+    "title": "Ticket FC-1026 update",
+    "body": "Inverter fan noise is now inspection.",
+    "createdAt": "2026-12-03T07:42:00.000",
+    "read": false,
+    "ticketId": "tkt-026"
+  },
+  {
+    "id": "ntf-023",
+    "userId": "u-t07",
+    "type": "assignment",
+    "title": "Job FC-1026",
+    "body": "Inverter fan noise – status inspection.",
+    "createdAt": "2026-12-03T07:42:00.000",
+    "read": false,
+    "ticketId": "tkt-026"
+  },
+  {
+    "id": "ntf-024",
+    "userId": "u-c06",
+    "type": "ticket",
+    "title": "Ticket FC-1027 update",
+    "body": "Charger offline after power cut is now open.",
+    "createdAt": "2026-12-03T01:25:00.000",
+    "read": true,
+    "ticketId": "tkt-027"
+  },
+  {
+    "id": "ntf-025",
+    "userId": "u-s01",
+    "type": "ticket",
+    "title": "New unassigned ticket",
+    "body": "FC-1027 – Charger offline after power cut",
+    "createdAt": "2026-12-03T01:25:00.000",
+    "read": false,
+    "ticketId": "tkt-027"
+  },
+  {
+    "id": "ntf-026",
+    "userId": "u-c04",
+    "type": "ticket",
+    "title": "Ticket FC-1028 update",
+    "body": "Battery module swelling suspected is now open.",
+    "createdAt": "2026-12-02T23:00:00.000",
+    "read": false,
+    "ticketId": "tkt-028"
+  },
+  {
+    "id": "ntf-027",
+    "userId": "u-s01",
+    "type": "ticket",
+    "title": "New unassigned ticket",
+    "body": "FC-1028 – Battery module swelling suspected",
+    "createdAt": "2026-12-02T23:00:00.000",
+    "read": true,
+    "ticketId": "tkt-028"
+  },
+  {
+    "id": "ntf-028",
+    "userId": "u-c01",
+    "type": "ticket",
+    "title": "Ticket FC-1029 update",
+    "body": "Request: annual inspection is now open.",
+    "createdAt": "2026-12-03T06:00:00.000",
+    "read": false,
+    "ticketId": "tkt-029"
+  },
+  {
+    "id": "ntf-029",
+    "userId": "u-s01",
+    "type": "ticket",
+    "title": "New unassigned ticket",
+    "body": "FC-1029 – Request: annual inspection",
+    "createdAt": "2026-12-03T06:00:00.000",
+    "read": false,
+    "ticketId": "tkt-029"
+  },
+  {
+    "id": "ntf-030",
+    "userId": "u-c02",
+    "type": "ticket",
+    "title": "Ticket FC-1030 update",
+    "body": "Insulation resistance warning is now cancelled.",
+    "createdAt": "2026-12-02T23:00:00.000",
+    "read": true,
+    "ticketId": "tkt-030"
+  },
+  {
+    "id": "ntf-031",
+    "userId": "u-c02",
+    "type": "approval",
+    "title": "Estimate awaiting your approval",
+    "body": "FC-1022: ₹12,980.00",
+    "createdAt": "2026-12-02T16:30:00.000",
+    "read": false,
+    "ticketId": "tkt-022"
+  },
+  {
+    "id": "ntf-032",
+    "userId": "u-c01",
+    "type": "approval",
+    "title": "Estimate awaiting your approval",
+    "body": "FC-1023: ₹11,800.00",
+    "createdAt": "2026-12-02T04:30:00.000",
+    "read": false,
+    "ticketId": "tkt-023"
+  },
+  {
+    "id": "ntf-033",
+    "userId": "u-a02",
+    "type": "approval",
+    "title": "Estimate awaiting your approval",
+    "body": "FC-1024: ₹14,750.00",
+    "createdAt": "2026-12-02T14:30:00.000",
+    "read": true,
+    "ticketId": "tkt-024"
+  },
+  {
+    "id": "ntf-034",
+    "userId": "u-m01",
+    "type": "approval",
+    "title": "Expense awaiting approval",
+    "body": "Amit Desai: ₹850.00 (Travel)",
+    "createdAt": "2026-12-03T05:32:00.000",
+    "read": false,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-035",
+    "userId": "u-m02",
+    "type": "approval",
+    "title": "Expense awaiting approval",
+    "body": "Pooja Joshi: ₹1,200.00 (Travel)",
+    "createdAt": "2026-12-03T06:29:00.000",
+    "read": false,
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "ntf-036",
+    "userId": "u-m02",
+    "type": "approval",
+    "title": "Expense awaiting approval",
+    "body": "Manoj Yadav: ₹2,400.00 (Tools)",
+    "createdAt": "2026-12-03T06:26:00.000",
+    "read": true,
+    "ticketId": "tkt-018"
+  },
+  {
+    "id": "ntf-037",
+    "userId": "u-m01",
+    "type": "approval",
+    "title": "Expense awaiting approval",
+    "body": "Farhan Sheikh: ₹3,200.00 (Accommodation)",
+    "createdAt": "2026-12-03T05:50:00.000",
+    "read": false,
+    "ticketId": "tkt-020"
+  },
+  {
+    "id": "ntf-038",
+    "userId": "u-s01",
+    "type": "approval",
+    "title": "RMA awaiting approval",
+    "body": "RMA-0001 – 1 part(s)",
+    "createdAt": "2026-12-02T18:02:00.000",
+    "read": false,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-039",
+    "userId": "u-s01",
+    "type": "approval",
+    "title": "RMA awaiting approval",
+    "body": "RMA-0002 – 1 part(s)",
+    "createdAt": "2026-12-02T15:09:00.000",
+    "read": true,
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "ntf-040",
+    "userId": "u-s01",
+    "type": "approval",
+    "title": "RMA awaiting approval",
+    "body": "RMA-0004 – 1 part(s)",
+    "createdAt": "2026-12-02T18:22:00.000",
+    "read": false,
+    "ticketId": "tkt-019"
+  },
+  {
+    "id": "ntf-041",
+    "userId": "u-c03",
+    "type": "payment",
+    "title": "Invoice INV-2026-0012 issued",
+    "body": "Amount due ₹6,112.40.",
+    "createdAt": "2026-11-20T14:00:00.000",
+    "read": false,
+    "ticketId": "tkt-012"
+  },
+  {
+    "id": "ntf-042",
+    "userId": "u-c05",
+    "type": "payment",
+    "title": "Invoice INV-2026-0013 issued",
+    "body": "Amount due ₹12,036.00.",
+    "createdAt": "2026-11-20T05:36:00.000",
+    "read": true,
+    "ticketId": "tkt-013"
+  },
+  {
+    "id": "ntf-043",
+    "userId": "u-c07",
+    "type": "payment",
+    "title": "Invoice INV-2026-0014 issued",
+    "body": "Amount due ₹15,222.00.",
+    "createdAt": "2026-11-20T11:36:00.000",
+    "read": false,
+    "ticketId": "tkt-014"
+  },
+  {
+    "id": "ntf-044",
+    "userId": "u-c01",
+    "type": "payment",
+    "title": "Invoice INV-2026-0015 issued",
+    "body": "Amount due ₹9,440.00.",
+    "createdAt": "2026-11-24T00:48:00.000",
+    "read": false,
+    "ticketId": "tkt-015"
+  },
+  {
+    "id": "ntf-045",
+    "userId": "u-c04",
+    "type": "ticket",
+    "title": "How did we do?",
+    "body": "Share feedback on FC-1011.",
+    "createdAt": "2026-11-18T15:48:00.000",
+    "read": true,
+    "ticketId": "tkt-011"
+  },
+  {
+    "id": "ntf-046",
+    "userId": "u-c03",
+    "type": "ticket",
+    "title": "How did we do?",
+    "body": "Share feedback on FC-1012.",
+    "createdAt": "2026-11-20T17:00:00.000",
+    "read": false,
+    "ticketId": "tkt-012"
+  },
+  {
+    "id": "ntf-047",
+    "userId": "u-c05",
+    "type": "ticket",
+    "title": "How did we do?",
+    "body": "Share feedback on FC-1013.",
+    "createdAt": "2026-11-20T08:36:00.000",
+    "read": false,
+    "ticketId": "tkt-013"
+  },
+  {
+    "id": "ntf-048",
+    "userId": "u-c07",
+    "type": "ticket",
+    "title": "How did we do?",
+    "body": "Share feedback on FC-1014.",
+    "createdAt": "2026-11-20T14:36:00.000",
+    "read": true,
+    "ticketId": "tkt-014"
+  },
+  {
+    "id": "ntf-049",
+    "userId": "u-c01",
+    "type": "ticket",
+    "title": "How did we do?",
+    "body": "Share feedback on FC-1015.",
+    "createdAt": "2026-11-24T03:48:00.000",
+    "read": false,
+    "ticketId": "tkt-015"
+  },
+  {
+    "id": "ntf-050",
+    "userId": "u-m01",
+    "type": "inventory",
+    "title": "Low stock: IGBT-MOD",
+    "body": "IGBT power module – 2 left (reorder at 2).",
+    "createdAt": "2026-12-03T03:00:00.000",
+    "read": false,
+    "ticketId": null
+  },
+  {
+    "id": "ntf-051",
+    "userId": "u-a01",
+    "type": "inventory",
+    "title": "Low stock: IGBT-MOD",
+    "body": "IGBT power module – 2 left (reorder at 2).",
+    "createdAt": "2026-12-03T03:00:00.000",
+    "read": true,
+    "ticketId": null
+  },
+  {
+    "id": "ntf-052",
+    "userId": "u-m01",
+    "type": "inventory",
+    "title": "Low stock: BAT-5KWH",
+    "body": "Battery module 5 kWh – 2 left (reorder at 2).",
+    "createdAt": "2026-12-03T03:00:00.000",
+    "read": false,
+    "ticketId": null
+  },
+  {
+    "id": "ntf-053",
+    "userId": "u-a01",
+    "type": "inventory",
+    "title": "Low stock: BAT-5KWH",
+    "body": "Battery module 5 kWh – 2 left (reorder at 2).",
+    "createdAt": "2026-12-03T03:00:00.000",
+    "read": false,
+    "ticketId": null
+  },
+  {
+    "id": "ntf-054",
+    "userId": "u-a01",
+    "type": "inventory",
+    "title": "Spare part added to FC-1019",
+    "body": "Imran Qureshi used spare parts on this job.",
+    "createdAt": "2026-12-03T07:33:00.000",
+    "read": true,
+    "ticketId": "tkt-019"
+  },
+  {
+    "id": "ntf-055",
+    "userId": "u-a01",
+    "type": "inventory",
+    "title": "Spare part added to FC-1020",
+    "body": "Farhan Sheikh used spare parts on this job.",
+    "createdAt": "2026-12-03T07:20:00.000",
+    "read": false,
+    "ticketId": "tkt-020"
+  },
+  {
+    "id": "ntf-056",
+    "userId": "u-t07",
+    "type": "chat",
+    "title": "Kavya Menon in FC-1014 – Cable overheating warning",
+    "body": "Thanks, appreciated.",
+    "createdAt": "2026-12-03T00:45:00.000",
+    "read": false,
+    "ticketId": "tkt-014"
+  },
+  {
+    "id": "ntf-057",
+    "userId": "u-m01",
+    "type": "chat",
+    "title": "Kavya Menon in FC-1014 – Cable overheating warning",
+    "body": "Thanks, appreciated.",
+    "createdAt": "2026-12-03T00:45:00.000",
+    "read": true,
+    "ticketId": "tkt-014"
+  },
+  {
+    "id": "ntf-058",
+    "userId": "u-t01",
+    "type": "chat",
+    "title": "Ananya Rao in FC-1016 – Inverter not starting after sunrise",
+    "body": "Thanks, appreciated.",
+    "createdAt": "2026-12-03T01:05:00.000",
+    "read": false,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-059",
+    "userId": "u-m01",
+    "type": "chat",
+    "title": "Ananya Rao in FC-1016 – Inverter not starting after sunrise",
+    "body": "Thanks, appreciated.",
+    "createdAt": "2026-12-03T01:05:00.000",
+    "read": false,
+    "ticketId": "tkt-016"
+  },
+  {
+    "id": "ntf-060",
+    "userId": "u-t05",
+    "type": "chat",
+    "title": "Sneha Patil in FC-1017 – No data on monitoring portal",
+    "body": "Thanks, appreciated.",
+    "createdAt": "2026-12-03T01:25:00.000",
+    "read": true,
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "ntf-061",
+    "userId": "u-m02",
+    "type": "chat",
+    "title": "Sneha Patil in FC-1017 – No data on monitoring portal",
+    "body": "Thanks, appreciated.",
+    "createdAt": "2026-12-03T01:25:00.000",
+    "read": false,
+    "ticketId": "tkt-017"
+  },
+  {
+    "id": "ntf-062",
+    "userId": "u-c04",
+    "type": "chat",
+    "title": "System in FC-1018 – State-of-charge stuck at 100%",
+    "body": "Video support call ended · 04:12",
+    "createdAt": "2026-12-03T07:30:00.000",
+    "read": false,
+    "ticketId": "tkt-018"
+  },
+  {
+    "id": "ntf-063",
+    "userId": "u-t04",
+    "type": "chat",
+    "title": "System in FC-1018 – State-of-charge stuck at 100%",
+    "body": "Video support call ended · 04:12",
+    "createdAt": "2026-12-03T07:30:00.000",
+    "read": true,
+    "ticketId": "tkt-018"
+  },
+  {
+    "id": "ntf-064",
+    "userId": "u-s01",
+    "type": "chat",
+    "title": "System in FC-1018 – State-of-charge stuck at 100%",
+    "body": "Video support call ended · 04:12",
+    "createdAt": "2026-12-03T07:30:00.000",
+    "read": false,
+    "ticketId": "tkt-018"
+  }
+]

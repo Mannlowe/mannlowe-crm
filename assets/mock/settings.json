@@ -1,0 +1,64 @@
+{
+  "billing": {
+    "gstBasisPoints": 1800,
+    "labourRatePerHourPaise": 150000,
+    "visitChargePaise": 50000,
+    "currency": "INR",
+    "invoicePrefix": "INV",
+    "paymentTermsDays": 15
+  },
+  "role-permissions": {
+    "client": [
+      "createTicket",
+      "approveEstimate",
+      "payInvoice"
+    ],
+    "technician": [
+      "respondAssignment",
+      "scheduleVisit",
+      "logService",
+      "manageParts",
+      "submitExpense",
+      "requestRma",
+      "submitClosure"
+    ],
+    "manager": [
+      "viewAllTickets",
+      "assignTechnician",
+      "approveExpense",
+      "approveClosure",
+      "viewFinance",
+      "viewReports"
+    ],
+    "supervisor": [
+      "viewAllTickets",
+      "assignTechnician",
+      "escalateTicket",
+      "approveExpense",
+      "approveClosure",
+      "approveRma",
+      "verifyService"
+    ],
+    "admin": [
+      "viewAllTickets",
+      "assignTechnician",
+      "escalateTicket",
+      "viewFinance",
+      "viewReports",
+      "manageUsers",
+      "manageRoles",
+      "manageOrganizations",
+      "configureSettings",
+      "configureInventory",
+      "viewAuditLogs",
+      "approveRma"
+    ]
+  },
+  "workflow": {
+    "blockDuplicateTickets": true,
+    "warnOutOfWarranty": true,
+    "requireClosureImages": true,
+    "requirePartRemarks": false,
+    "requireEstimateBeforeClosure": true
+  }
+}

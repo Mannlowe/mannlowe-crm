@@ -1,0 +1,2962 @@
+[
+  {
+    "id": "act-001",
+    "ticketId": "tkt-001",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1001 created",
+    "at": "2026-11-04T05:00:00.000"
+  },
+  {
+    "id": "act-002",
+    "ticketId": "tkt-001",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-11-04T08:44:00.000"
+  },
+  {
+    "id": "act-003",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "assignment",
+    "message": "Amit Desai accepted the assignment",
+    "at": "2026-11-04T12:28:00.000"
+  },
+  {
+    "id": "act-004",
+    "ticketId": "tkt-001",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 4 Nov, 7:56 PM",
+    "at": "2026-11-04T16:12:00.000"
+  },
+  {
+    "id": "act-005",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai started travel to site",
+    "at": "2026-11-04T19:56:00.000"
+  },
+  {
+    "id": "act-006",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai arrived on site",
+    "at": "2026-11-04T23:40:00.000"
+  },
+  {
+    "id": "act-007",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-05T03:19:00.000"
+  },
+  {
+    "id": "act-008",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-05T03:24:00.000"
+  },
+  {
+    "id": "act-009",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-05T07:03:00.000"
+  },
+  {
+    "id": "act-010",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-05T07:08:00.000"
+  },
+  {
+    "id": "act-011",
+    "ticketId": "tkt-001",
+    "actorId": "u-t01",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-05T10:52:00.000"
+  },
+  {
+    "id": "act-012",
+    "ticketId": "tkt-001",
+    "actorId": "u-m01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-05T14:36:00.000"
+  },
+  {
+    "id": "act-013",
+    "ticketId": "tkt-001",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0001 generated for ₹6,962.00",
+    "at": "2026-11-05T15:36:00.000"
+  },
+  {
+    "id": "act-014",
+    "ticketId": "tkt-002",
+    "actorId": "u-c02",
+    "kind": "created",
+    "message": "Ticket FC-1002 created",
+    "at": "2026-11-05T01:00:00.000"
+  },
+  {
+    "id": "act-015",
+    "ticketId": "tkt-002",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Farhan Sheikh",
+    "at": "2026-11-05T11:40:00.000"
+  },
+  {
+    "id": "act-016",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "assignment",
+    "message": "Farhan Sheikh accepted the assignment",
+    "at": "2026-11-05T22:20:00.000"
+  },
+  {
+    "id": "act-017",
+    "ticketId": "tkt-002",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 6 Nov, 7:40 PM",
+    "at": "2026-11-06T09:00:00.000"
+  },
+  {
+    "id": "act-018",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh started travel to site",
+    "at": "2026-11-06T19:40:00.000"
+  },
+  {
+    "id": "act-019",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh arrived on site",
+    "at": "2026-11-07T06:20:00.000"
+  },
+  {
+    "id": "act-020",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-07T16:55:00.000"
+  },
+  {
+    "id": "act-021",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-07T17:00:00.000"
+  },
+  {
+    "id": "act-022",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-08T03:35:00.000"
+  },
+  {
+    "id": "act-023",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-08T03:40:00.000"
+  },
+  {
+    "id": "act-024",
+    "ticketId": "tkt-002",
+    "actorId": "u-t02",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-08T14:20:00.000"
+  },
+  {
+    "id": "act-025",
+    "ticketId": "tkt-002",
+    "actorId": "u-m01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-09T01:00:00.000"
+  },
+  {
+    "id": "act-026",
+    "ticketId": "tkt-002",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0002 generated for ₹8,661.20",
+    "at": "2026-11-09T02:00:00.000"
+  },
+  {
+    "id": "act-027",
+    "ticketId": "tkt-003",
+    "actorId": "u-c03",
+    "kind": "created",
+    "message": "Ticket FC-1003 created",
+    "at": "2026-11-06T07:00:00.000"
+  },
+  {
+    "id": "act-028",
+    "ticketId": "tkt-003",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Lakshmi Reddy",
+    "at": "2026-11-06T14:12:00.000"
+  },
+  {
+    "id": "act-029",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "assignment",
+    "message": "Lakshmi Reddy accepted the assignment",
+    "at": "2026-11-06T21:24:00.000"
+  },
+  {
+    "id": "act-030",
+    "ticketId": "tkt-003",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 7 Nov, 11:48 AM",
+    "at": "2026-11-07T04:36:00.000"
+  },
+  {
+    "id": "act-031",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "statusChange",
+    "message": "Lakshmi Reddy started travel to site",
+    "at": "2026-11-07T11:48:00.000"
+  },
+  {
+    "id": "act-032",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "statusChange",
+    "message": "Lakshmi Reddy arrived on site",
+    "at": "2026-11-07T19:00:00.000"
+  },
+  {
+    "id": "act-033",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-08T02:07:00.000"
+  },
+  {
+    "id": "act-034",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-08T02:12:00.000"
+  },
+  {
+    "id": "act-035",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-08T09:19:00.000"
+  },
+  {
+    "id": "act-036",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-08T09:24:00.000"
+  },
+  {
+    "id": "act-037",
+    "ticketId": "tkt-003",
+    "actorId": "u-t03",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-08T16:36:00.000"
+  },
+  {
+    "id": "act-038",
+    "ticketId": "tkt-003",
+    "actorId": "u-s01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-08T23:48:00.000"
+  },
+  {
+    "id": "act-039",
+    "ticketId": "tkt-003",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0003 generated for ₹9,440.00",
+    "at": "2026-11-09T00:48:00.000"
+  },
+  {
+    "id": "act-040",
+    "ticketId": "tkt-004",
+    "actorId": "u-c04",
+    "kind": "created",
+    "message": "Ticket FC-1004 created",
+    "at": "2026-11-07T13:00:00.000"
+  },
+  {
+    "id": "act-041",
+    "ticketId": "tkt-004",
+    "actorId": "u-m02",
+    "kind": "assignment",
+    "message": "Assigned to Manoj Yadav",
+    "at": "2026-11-07T18:20:00.000"
+  },
+  {
+    "id": "act-042",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "assignment",
+    "message": "Manoj Yadav accepted the assignment",
+    "at": "2026-11-07T23:40:00.000"
+  },
+  {
+    "id": "act-043",
+    "ticketId": "tkt-004",
+    "actorId": "u-m02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 8 Nov, 10:20 AM",
+    "at": "2026-11-08T05:00:00.000"
+  },
+  {
+    "id": "act-044",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "statusChange",
+    "message": "Manoj Yadav started travel to site",
+    "at": "2026-11-08T10:20:00.000"
+  },
+  {
+    "id": "act-045",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "statusChange",
+    "message": "Manoj Yadav arrived on site",
+    "at": "2026-11-08T15:40:00.000"
+  },
+  {
+    "id": "act-046",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-08T20:55:00.000"
+  },
+  {
+    "id": "act-047",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-08T21:00:00.000"
+  },
+  {
+    "id": "act-048",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-09T02:15:00.000"
+  },
+  {
+    "id": "act-049",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-09T02:20:00.000"
+  },
+  {
+    "id": "act-050",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Waiting for parts: BMS controller",
+    "at": "2026-11-08T22:20:00.000"
+  },
+  {
+    "id": "act-051",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Work resumed",
+    "at": "2026-11-09T00:12:00.000"
+  },
+  {
+    "id": "act-052",
+    "ticketId": "tkt-004",
+    "actorId": "u-t04",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-09T07:40:00.000"
+  },
+  {
+    "id": "act-053",
+    "ticketId": "tkt-004",
+    "actorId": "u-m02",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-09T13:00:00.000"
+  },
+  {
+    "id": "act-054",
+    "ticketId": "tkt-004",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0004 generated for ₹25,960.00",
+    "at": "2026-11-09T14:00:00.000"
+  },
+  {
+    "id": "act-055",
+    "ticketId": "tkt-005",
+    "actorId": "u-c05",
+    "kind": "created",
+    "message": "Ticket FC-1005 created",
+    "at": "2026-11-08T19:00:00.000"
+  },
+  {
+    "id": "act-056",
+    "ticketId": "tkt-005",
+    "actorId": "u-m02",
+    "kind": "assignment",
+    "message": "Assigned to Pooja Joshi",
+    "at": "2026-11-09T03:48:00.000"
+  },
+  {
+    "id": "act-057",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "assignment",
+    "message": "Pooja Joshi accepted the assignment",
+    "at": "2026-11-09T12:36:00.000"
+  },
+  {
+    "id": "act-058",
+    "ticketId": "tkt-005",
+    "actorId": "u-m02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 10 Nov, 6:12 AM",
+    "at": "2026-11-09T21:24:00.000"
+  },
+  {
+    "id": "act-059",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "statusChange",
+    "message": "Pooja Joshi started travel to site",
+    "at": "2026-11-10T06:12:00.000"
+  },
+  {
+    "id": "act-060",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "statusChange",
+    "message": "Pooja Joshi arrived on site",
+    "at": "2026-11-10T15:00:00.000"
+  },
+  {
+    "id": "act-061",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-10T23:43:00.000"
+  },
+  {
+    "id": "act-062",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-10T23:48:00.000"
+  },
+  {
+    "id": "act-063",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-11T08:31:00.000"
+  },
+  {
+    "id": "act-064",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-11T08:36:00.000"
+  },
+  {
+    "id": "act-065",
+    "ticketId": "tkt-005",
+    "actorId": "u-t05",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-11T17:24:00.000"
+  },
+  {
+    "id": "act-066",
+    "ticketId": "tkt-005",
+    "actorId": "u-m02",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-12T02:12:00.000"
+  },
+  {
+    "id": "act-067",
+    "ticketId": "tkt-005",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0005 generated for ₹6,112.40",
+    "at": "2026-11-12T03:12:00.000"
+  },
+  {
+    "id": "act-068",
+    "ticketId": "tkt-006",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1006 created",
+    "at": "2026-11-10T01:00:00.000"
+  },
+  {
+    "id": "act-069",
+    "ticketId": "tkt-006",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-11-10T05:48:00.000"
+  },
+  {
+    "id": "act-070",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "assignment",
+    "message": "Amit Desai accepted the assignment",
+    "at": "2026-11-10T10:36:00.000"
+  },
+  {
+    "id": "act-071",
+    "ticketId": "tkt-006",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 10 Nov, 8:12 PM",
+    "at": "2026-11-10T15:24:00.000"
+  },
+  {
+    "id": "act-072",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai started travel to site",
+    "at": "2026-11-10T20:12:00.000"
+  },
+  {
+    "id": "act-073",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai arrived on site",
+    "at": "2026-11-11T01:00:00.000"
+  },
+  {
+    "id": "act-074",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-11T05:43:00.000"
+  },
+  {
+    "id": "act-075",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-11T05:48:00.000"
+  },
+  {
+    "id": "act-076",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-11T10:31:00.000"
+  },
+  {
+    "id": "act-077",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-11T10:36:00.000"
+  },
+  {
+    "id": "act-078",
+    "ticketId": "tkt-006",
+    "actorId": "u-t01",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-11T15:24:00.000"
+  },
+  {
+    "id": "act-079",
+    "ticketId": "tkt-006",
+    "actorId": "u-s01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-11T20:12:00.000"
+  },
+  {
+    "id": "act-080",
+    "ticketId": "tkt-006",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0006 generated for ₹15,222.00",
+    "at": "2026-11-11T21:12:00.000"
+  },
+  {
+    "id": "act-081",
+    "ticketId": "tkt-007",
+    "actorId": "u-c06",
+    "kind": "created",
+    "message": "Ticket FC-1007 created",
+    "at": "2026-11-11T07:00:00.000"
+  },
+  {
+    "id": "act-082",
+    "ticketId": "tkt-007",
+    "actorId": "u-a02",
+    "kind": "assignment",
+    "message": "Assigned to Imran Qureshi",
+    "at": "2026-11-11T16:20:00.000"
+  },
+  {
+    "id": "act-083",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "assignment",
+    "message": "Imran Qureshi accepted the assignment",
+    "at": "2026-11-12T01:40:00.000"
+  },
+  {
+    "id": "act-084",
+    "ticketId": "tkt-007",
+    "actorId": "u-a02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 12 Nov, 8:20 PM",
+    "at": "2026-11-12T11:00:00.000"
+  },
+  {
+    "id": "act-085",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Imran Qureshi started travel to site",
+    "at": "2026-11-12T20:20:00.000"
+  },
+  {
+    "id": "act-086",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Imran Qureshi arrived on site",
+    "at": "2026-11-13T05:40:00.000"
+  },
+  {
+    "id": "act-087",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-13T14:55:00.000"
+  },
+  {
+    "id": "act-088",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-13T15:00:00.000"
+  },
+  {
+    "id": "act-089",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-14T00:15:00.000"
+  },
+  {
+    "id": "act-090",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-14T00:20:00.000"
+  },
+  {
+    "id": "act-091",
+    "ticketId": "tkt-007",
+    "actorId": "u-t06",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-14T09:40:00.000"
+  },
+  {
+    "id": "act-092",
+    "ticketId": "tkt-007",
+    "actorId": "u-a02",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-14T19:00:00.000"
+  },
+  {
+    "id": "act-093",
+    "ticketId": "tkt-007",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0007 generated for ₹20,296.00",
+    "at": "2026-11-14T20:00:00.000"
+  },
+  {
+    "id": "act-094",
+    "ticketId": "tkt-008",
+    "actorId": "u-c07",
+    "kind": "created",
+    "message": "Ticket FC-1008 created",
+    "at": "2026-11-12T13:00:00.000"
+  },
+  {
+    "id": "act-095",
+    "ticketId": "tkt-008",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Farhan Sheikh",
+    "at": "2026-11-12T14:04:00.000"
+  },
+  {
+    "id": "act-096",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "assignment",
+    "message": "Farhan Sheikh accepted the assignment",
+    "at": "2026-11-12T15:08:00.000"
+  },
+  {
+    "id": "act-097",
+    "ticketId": "tkt-008",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 12 Nov, 5:16 PM",
+    "at": "2026-11-12T16:12:00.000"
+  },
+  {
+    "id": "act-098",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh started travel to site",
+    "at": "2026-11-12T17:16:00.000"
+  },
+  {
+    "id": "act-099",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh arrived on site",
+    "at": "2026-11-12T18:20:00.000"
+  },
+  {
+    "id": "act-100",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-12T19:19:00.000"
+  },
+  {
+    "id": "act-101",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-12T19:24:00.000"
+  },
+  {
+    "id": "act-102",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-12T20:23:00.000"
+  },
+  {
+    "id": "act-103",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-12T20:28:00.000"
+  },
+  {
+    "id": "act-104",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-12T21:32:00.000"
+  },
+  {
+    "id": "act-105",
+    "ticketId": "tkt-008",
+    "actorId": "u-m01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-12T22:36:00.000"
+  },
+  {
+    "id": "act-106",
+    "ticketId": "tkt-008",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0008 generated for ₹17,346.00",
+    "at": "2026-11-12T23:36:00.000"
+  },
+  {
+    "id": "act-107",
+    "ticketId": "tkt-009",
+    "actorId": "u-a02",
+    "kind": "created",
+    "message": "Ticket FC-1009 created",
+    "at": "2026-11-13T19:00:00.000"
+  },
+  {
+    "id": "act-108",
+    "ticketId": "tkt-009",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Lakshmi Reddy",
+    "at": "2026-11-14T02:12:00.000"
+  },
+  {
+    "id": "act-109",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "assignment",
+    "message": "Lakshmi Reddy accepted the assignment",
+    "at": "2026-11-14T09:24:00.000"
+  },
+  {
+    "id": "act-110",
+    "ticketId": "tkt-009",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 14 Nov, 11:48 PM",
+    "at": "2026-11-14T16:36:00.000"
+  },
+  {
+    "id": "act-111",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "statusChange",
+    "message": "Lakshmi Reddy started travel to site",
+    "at": "2026-11-14T23:48:00.000"
+  },
+  {
+    "id": "act-112",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "statusChange",
+    "message": "Lakshmi Reddy arrived on site",
+    "at": "2026-11-15T07:00:00.000"
+  },
+  {
+    "id": "act-113",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-15T14:07:00.000"
+  },
+  {
+    "id": "act-114",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-15T14:12:00.000"
+  },
+  {
+    "id": "act-115",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-15T21:19:00.000"
+  },
+  {
+    "id": "act-116",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-15T21:24:00.000"
+  },
+  {
+    "id": "act-117",
+    "ticketId": "tkt-009",
+    "actorId": "u-t03",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-16T04:36:00.000"
+  },
+  {
+    "id": "act-118",
+    "ticketId": "tkt-009",
+    "actorId": "u-s01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-16T11:48:00.000"
+  },
+  {
+    "id": "act-119",
+    "ticketId": "tkt-009",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0009 generated for ₹4,720.00",
+    "at": "2026-11-16T12:48:00.000"
+  },
+  {
+    "id": "act-120",
+    "ticketId": "tkt-010",
+    "actorId": "u-c02",
+    "kind": "created",
+    "message": "Ticket FC-1010 created",
+    "at": "2026-11-15T01:00:00.000"
+  },
+  {
+    "id": "act-121",
+    "ticketId": "tkt-010",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Pooja Joshi",
+    "at": "2026-11-15T14:20:00.000"
+  },
+  {
+    "id": "act-122",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "assignment",
+    "message": "Pooja Joshi accepted the assignment",
+    "at": "2026-11-16T03:40:00.000"
+  },
+  {
+    "id": "act-123",
+    "ticketId": "tkt-010",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 17 Nov, 6:20 AM",
+    "at": "2026-11-16T17:00:00.000"
+  },
+  {
+    "id": "act-124",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "statusChange",
+    "message": "Pooja Joshi started travel to site",
+    "at": "2026-11-17T06:20:00.000"
+  },
+  {
+    "id": "act-125",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "statusChange",
+    "message": "Pooja Joshi arrived on site",
+    "at": "2026-11-17T19:40:00.000"
+  },
+  {
+    "id": "act-126",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-18T08:55:00.000"
+  },
+  {
+    "id": "act-127",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-18T09:00:00.000"
+  },
+  {
+    "id": "act-128",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-18T22:15:00.000"
+  },
+  {
+    "id": "act-129",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-18T22:20:00.000"
+  },
+  {
+    "id": "act-130",
+    "ticketId": "tkt-010",
+    "actorId": "u-t05",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-19T11:40:00.000"
+  },
+  {
+    "id": "act-131",
+    "ticketId": "tkt-010",
+    "actorId": "u-m01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-20T01:00:00.000"
+  },
+  {
+    "id": "act-132",
+    "ticketId": "tkt-010",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0010 generated for ₹7,670.00",
+    "at": "2026-11-20T02:00:00.000"
+  },
+  {
+    "id": "act-133",
+    "ticketId": "tkt-011",
+    "actorId": "u-c04",
+    "kind": "created",
+    "message": "Ticket FC-1011 created",
+    "at": "2026-11-16T07:00:00.000"
+  },
+  {
+    "id": "act-134",
+    "ticketId": "tkt-011",
+    "actorId": "u-m02",
+    "kind": "assignment",
+    "message": "Assigned to Manoj Yadav",
+    "at": "2026-11-16T12:52:00.000"
+  },
+  {
+    "id": "act-135",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "assignment",
+    "message": "Manoj Yadav accepted the assignment",
+    "at": "2026-11-16T18:44:00.000"
+  },
+  {
+    "id": "act-136",
+    "ticketId": "tkt-011",
+    "actorId": "u-m02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 17 Nov, 6:28 AM",
+    "at": "2026-11-17T00:36:00.000"
+  },
+  {
+    "id": "act-137",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "statusChange",
+    "message": "Manoj Yadav started travel to site",
+    "at": "2026-11-17T06:28:00.000"
+  },
+  {
+    "id": "act-138",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "statusChange",
+    "message": "Manoj Yadav arrived on site",
+    "at": "2026-11-17T12:20:00.000"
+  },
+  {
+    "id": "act-139",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-17T18:07:00.000"
+  },
+  {
+    "id": "act-140",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-17T18:12:00.000"
+  },
+  {
+    "id": "act-141",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-17T23:59:00.000"
+  },
+  {
+    "id": "act-142",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-18T00:04:00.000"
+  },
+  {
+    "id": "act-143",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Waiting for parts: BMS controller unit",
+    "at": "2026-11-17T19:40:00.000"
+  },
+  {
+    "id": "act-144",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Work resumed",
+    "at": "2026-11-17T21:43:00.000"
+  },
+  {
+    "id": "act-145",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-18T05:56:00.000"
+  },
+  {
+    "id": "act-146",
+    "ticketId": "tkt-011",
+    "actorId": "u-m02",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-18T11:48:00.000"
+  },
+  {
+    "id": "act-147",
+    "ticketId": "tkt-011",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0011 generated for ₹31,270.00",
+    "at": "2026-11-18T12:48:00.000"
+  },
+  {
+    "id": "act-148",
+    "ticketId": "tkt-012",
+    "actorId": "u-c03",
+    "kind": "created",
+    "message": "Ticket FC-1012 created",
+    "at": "2026-11-17T13:00:00.000"
+  },
+  {
+    "id": "act-149",
+    "ticketId": "tkt-012",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Imran Qureshi",
+    "at": "2026-11-17T21:00:00.000"
+  },
+  {
+    "id": "act-150",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "assignment",
+    "message": "Imran Qureshi accepted the assignment",
+    "at": "2026-11-18T05:00:00.000"
+  },
+  {
+    "id": "act-151",
+    "ticketId": "tkt-012",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 18 Nov, 9:00 PM",
+    "at": "2026-11-18T13:00:00.000"
+  },
+  {
+    "id": "act-152",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Imran Qureshi started travel to site",
+    "at": "2026-11-18T21:00:00.000"
+  },
+  {
+    "id": "act-153",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Imran Qureshi arrived on site",
+    "at": "2026-11-19T05:00:00.000"
+  },
+  {
+    "id": "act-154",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-19T12:55:00.000"
+  },
+  {
+    "id": "act-155",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-19T13:00:00.000"
+  },
+  {
+    "id": "act-156",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-19T20:55:00.000"
+  },
+  {
+    "id": "act-157",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-19T21:00:00.000"
+  },
+  {
+    "id": "act-158",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Waiting for parts: cabinet air filters",
+    "at": "2026-11-19T15:00:00.000"
+  },
+  {
+    "id": "act-159",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Work resumed",
+    "at": "2026-11-19T17:48:00.000"
+  },
+  {
+    "id": "act-160",
+    "ticketId": "tkt-012",
+    "actorId": "u-t06",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-20T05:00:00.000"
+  },
+  {
+    "id": "act-161",
+    "ticketId": "tkt-012",
+    "actorId": "u-s01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-20T13:00:00.000"
+  },
+  {
+    "id": "act-162",
+    "ticketId": "tkt-012",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Reassigned from Farhan Sheikh to Imran Qureshi",
+    "at": "2026-11-17T20:40:00.000"
+  },
+  {
+    "id": "act-163",
+    "ticketId": "tkt-012",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0012 generated for ₹6,112.40",
+    "at": "2026-11-20T14:00:00.000"
+  },
+  {
+    "id": "act-164",
+    "ticketId": "tkt-013",
+    "actorId": "u-c05",
+    "kind": "created",
+    "message": "Ticket FC-1013 created",
+    "at": "2026-11-18T19:00:00.000"
+  },
+  {
+    "id": "act-165",
+    "ticketId": "tkt-013",
+    "actorId": "u-m02",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-11-18T22:44:00.000"
+  },
+  {
+    "id": "act-166",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "assignment",
+    "message": "Amit Desai accepted the assignment",
+    "at": "2026-11-19T02:28:00.000"
+  },
+  {
+    "id": "act-167",
+    "ticketId": "tkt-013",
+    "actorId": "u-m02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 19 Nov, 9:56 AM",
+    "at": "2026-11-19T06:12:00.000"
+  },
+  {
+    "id": "act-168",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai started travel to site",
+    "at": "2026-11-19T09:56:00.000"
+  },
+  {
+    "id": "act-169",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai arrived on site",
+    "at": "2026-11-19T13:40:00.000"
+  },
+  {
+    "id": "act-170",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-19T17:19:00.000"
+  },
+  {
+    "id": "act-171",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-19T17:24:00.000"
+  },
+  {
+    "id": "act-172",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-19T21:03:00.000"
+  },
+  {
+    "id": "act-173",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-19T21:08:00.000"
+  },
+  {
+    "id": "act-174",
+    "ticketId": "tkt-013",
+    "actorId": "u-t01",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-20T00:52:00.000"
+  },
+  {
+    "id": "act-175",
+    "ticketId": "tkt-013",
+    "actorId": "u-m02",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-20T04:36:00.000"
+  },
+  {
+    "id": "act-176",
+    "ticketId": "tkt-013",
+    "actorId": "u-m02",
+    "kind": "estimate",
+    "message": "Estimate EST-0001 sent for approval",
+    "at": "2026-11-18T20:30:00.000"
+  },
+  {
+    "id": "act-177",
+    "ticketId": "tkt-013",
+    "actorId": "u-c05",
+    "kind": "estimate",
+    "message": "Estimate EST-0001 approved by client",
+    "at": "2026-11-18T22:00:00.000"
+  },
+  {
+    "id": "act-178",
+    "ticketId": "tkt-013",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0013 generated for ₹12,036.00",
+    "at": "2026-11-20T05:36:00.000"
+  },
+  {
+    "id": "act-179",
+    "ticketId": "tkt-014",
+    "actorId": "u-c07",
+    "kind": "created",
+    "message": "Ticket FC-1014 created",
+    "at": "2026-11-20T01:00:00.000"
+  },
+  {
+    "id": "act-180",
+    "ticketId": "tkt-014",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Deepak Rao",
+    "at": "2026-11-20T02:04:00.000"
+  },
+  {
+    "id": "act-181",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "assignment",
+    "message": "Deepak Rao accepted the assignment",
+    "at": "2026-11-20T03:08:00.000"
+  },
+  {
+    "id": "act-182",
+    "ticketId": "tkt-014",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 20 Nov, 5:16 AM",
+    "at": "2026-11-20T04:12:00.000"
+  },
+  {
+    "id": "act-183",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "statusChange",
+    "message": "Deepak Rao started travel to site",
+    "at": "2026-11-20T05:16:00.000"
+  },
+  {
+    "id": "act-184",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "statusChange",
+    "message": "Deepak Rao arrived on site",
+    "at": "2026-11-20T06:20:00.000"
+  },
+  {
+    "id": "act-185",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-20T07:19:00.000"
+  },
+  {
+    "id": "act-186",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-20T07:24:00.000"
+  },
+  {
+    "id": "act-187",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-20T08:23:00.000"
+  },
+  {
+    "id": "act-188",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-20T08:28:00.000"
+  },
+  {
+    "id": "act-189",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-20T09:32:00.000"
+  },
+  {
+    "id": "act-190",
+    "ticketId": "tkt-014",
+    "actorId": "u-m01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-20T10:36:00.000"
+  },
+  {
+    "id": "act-191",
+    "ticketId": "tkt-014",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0014 generated for ₹15,222.00",
+    "at": "2026-11-20T11:36:00.000"
+  },
+  {
+    "id": "act-192",
+    "ticketId": "tkt-015",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1015 created",
+    "at": "2026-11-21T07:00:00.000"
+  },
+  {
+    "id": "act-193",
+    "ticketId": "tkt-015",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Farhan Sheikh",
+    "at": "2026-11-21T14:12:00.000"
+  },
+  {
+    "id": "act-194",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "assignment",
+    "message": "Farhan Sheikh accepted the assignment",
+    "at": "2026-11-21T21:24:00.000"
+  },
+  {
+    "id": "act-195",
+    "ticketId": "tkt-015",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 22 Nov, 11:48 AM",
+    "at": "2026-11-22T04:36:00.000"
+  },
+  {
+    "id": "act-196",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh started travel to site",
+    "at": "2026-11-22T11:48:00.000"
+  },
+  {
+    "id": "act-197",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh arrived on site",
+    "at": "2026-11-22T19:00:00.000"
+  },
+  {
+    "id": "act-198",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-11-23T02:07:00.000"
+  },
+  {
+    "id": "act-199",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-11-23T02:12:00.000"
+  },
+  {
+    "id": "act-200",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-11-23T09:19:00.000"
+  },
+  {
+    "id": "act-201",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-11-23T09:24:00.000"
+  },
+  {
+    "id": "act-202",
+    "ticketId": "tkt-015",
+    "actorId": "u-t02",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-11-23T16:36:00.000"
+  },
+  {
+    "id": "act-203",
+    "ticketId": "tkt-015",
+    "actorId": "u-s01",
+    "kind": "closure",
+    "message": "Closure approved – ticket closed",
+    "at": "2026-11-23T23:48:00.000"
+  },
+  {
+    "id": "act-204",
+    "ticketId": "tkt-015",
+    "actorId": "u-s01",
+    "kind": "estimate",
+    "message": "Estimate EST-0002 sent for approval",
+    "at": "2026-11-21T08:30:00.000"
+  },
+  {
+    "id": "act-205",
+    "ticketId": "tkt-015",
+    "actorId": "u-c01",
+    "kind": "estimate",
+    "message": "Estimate EST-0002 rejected by client",
+    "at": "2026-11-21T10:00:00.000"
+  },
+  {
+    "id": "act-206",
+    "ticketId": "tkt-015",
+    "actorId": "u-s01",
+    "kind": "estimate",
+    "message": "Estimate EST-0003 sent for approval",
+    "at": "2026-11-21T10:00:00.000"
+  },
+  {
+    "id": "act-207",
+    "ticketId": "tkt-015",
+    "actorId": "u-c01",
+    "kind": "estimate",
+    "message": "Estimate EST-0003 approved by client",
+    "at": "2026-11-21T12:00:00.000"
+  },
+  {
+    "id": "act-208",
+    "ticketId": "tkt-015",
+    "actorId": "system",
+    "kind": "invoice",
+    "message": "Invoice INV-2026-0015 generated for ₹9,440.00",
+    "at": "2026-11-24T00:48:00.000"
+  },
+  {
+    "id": "act-209",
+    "ticketId": "tkt-016",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1016 created",
+    "at": "2026-12-01T17:00:00.000"
+  },
+  {
+    "id": "act-210",
+    "ticketId": "tkt-016",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-12-01T21:49:00.000"
+  },
+  {
+    "id": "act-211",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "assignment",
+    "message": "Amit Desai accepted the assignment",
+    "at": "2026-12-02T02:38:00.000"
+  },
+  {
+    "id": "act-212",
+    "ticketId": "tkt-016",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 2 Dec, 12:16 PM",
+    "at": "2026-12-02T07:27:00.000"
+  },
+  {
+    "id": "act-213",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai started travel to site",
+    "at": "2026-12-02T12:16:00.000"
+  },
+  {
+    "id": "act-214",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai arrived on site",
+    "at": "2026-12-02T17:05:00.000"
+  },
+  {
+    "id": "act-215",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-12-02T21:49:00.000"
+  },
+  {
+    "id": "act-216",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-12-02T21:54:00.000"
+  },
+  {
+    "id": "act-217",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-12-03T02:38:00.000"
+  },
+  {
+    "id": "act-218",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-12-03T02:43:00.000"
+  },
+  {
+    "id": "act-219",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "closure",
+    "message": "Closure report submitted for approval",
+    "at": "2026-12-03T07:32:00.000"
+  },
+  {
+    "id": "act-220",
+    "ticketId": "tkt-016",
+    "actorId": "u-m01",
+    "kind": "estimate",
+    "message": "Estimate EST-0004 sent for approval",
+    "at": "2026-12-01T18:30:00.000"
+  },
+  {
+    "id": "act-221",
+    "ticketId": "tkt-016",
+    "actorId": "u-c01",
+    "kind": "estimate",
+    "message": "Estimate EST-0004 approved by client",
+    "at": "2026-12-01T20:00:00.000"
+  },
+  {
+    "id": "act-222",
+    "ticketId": "tkt-017",
+    "actorId": "u-c05",
+    "kind": "created",
+    "message": "Ticket FC-1017 created",
+    "at": "2026-12-01T07:00:00.000"
+  },
+  {
+    "id": "act-223",
+    "ticketId": "tkt-017",
+    "actorId": "u-m02",
+    "kind": "assignment",
+    "message": "Assigned to Pooja Joshi",
+    "at": "2026-12-01T15:14:00.000"
+  },
+  {
+    "id": "act-224",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "assignment",
+    "message": "Pooja Joshi accepted the assignment",
+    "at": "2026-12-01T23:29:00.000"
+  },
+  {
+    "id": "act-225",
+    "ticketId": "tkt-017",
+    "actorId": "u-m02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 2 Dec, 3:59 PM",
+    "at": "2026-12-02T07:44:00.000"
+  },
+  {
+    "id": "act-226",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "statusChange",
+    "message": "Pooja Joshi started travel to site",
+    "at": "2026-12-02T15:59:00.000"
+  },
+  {
+    "id": "act-227",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "statusChange",
+    "message": "Pooja Joshi arrived on site",
+    "at": "2026-12-03T00:14:00.000"
+  },
+  {
+    "id": "act-228",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-12-03T08:24:00.000"
+  },
+  {
+    "id": "act-229",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-12-03T08:29:00.000"
+  },
+  {
+    "id": "act-230",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-12-03T08:29:00.000"
+  },
+  {
+    "id": "act-231",
+    "ticketId": "tkt-017",
+    "actorId": "u-m02",
+    "kind": "estimate",
+    "message": "Estimate EST-0005 sent for approval",
+    "at": "2026-12-01T08:30:00.000"
+  },
+  {
+    "id": "act-232",
+    "ticketId": "tkt-017",
+    "actorId": "u-c05",
+    "kind": "estimate",
+    "message": "Estimate EST-0005 approved by client",
+    "at": "2026-12-01T10:00:00.000"
+  },
+  {
+    "id": "act-233",
+    "ticketId": "tkt-018",
+    "actorId": "u-c04",
+    "kind": "created",
+    "message": "Ticket FC-1018 created",
+    "at": "2026-12-01T05:00:00.000"
+  },
+  {
+    "id": "act-234",
+    "ticketId": "tkt-018",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Manoj Yadav",
+    "at": "2026-12-01T13:32:00.000"
+  },
+  {
+    "id": "act-235",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "assignment",
+    "message": "Manoj Yadav accepted the assignment",
+    "at": "2026-12-01T22:05:00.000"
+  },
+  {
+    "id": "act-236",
+    "ticketId": "tkt-018",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 2 Dec, 3:10 PM",
+    "at": "2026-12-02T06:38:00.000"
+  },
+  {
+    "id": "act-237",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "statusChange",
+    "message": "Manoj Yadav started travel to site",
+    "at": "2026-12-02T15:10:00.000"
+  },
+  {
+    "id": "act-238",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "statusChange",
+    "message": "Manoj Yadav arrived on site",
+    "at": "2026-12-02T23:43:00.000"
+  },
+  {
+    "id": "act-239",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-12-03T08:11:00.000"
+  },
+  {
+    "id": "act-240",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-12-03T08:16:00.000"
+  },
+  {
+    "id": "act-241",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "work",
+    "message": "Waiting for parts: BMS controller (RMA requested)",
+    "at": "2026-12-03T08:26:00.000"
+  },
+  {
+    "id": "act-242",
+    "ticketId": "tkt-018",
+    "actorId": "u-s01",
+    "kind": "estimate",
+    "message": "Estimate EST-0006 sent for approval",
+    "at": "2026-12-01T06:30:00.000"
+  },
+  {
+    "id": "act-243",
+    "ticketId": "tkt-018",
+    "actorId": "u-c04",
+    "kind": "estimate",
+    "message": "Estimate EST-0006 approved by client",
+    "at": "2026-12-01T08:00:00.000"
+  },
+  {
+    "id": "act-244",
+    "ticketId": "tkt-019",
+    "actorId": "u-c06",
+    "kind": "created",
+    "message": "Ticket FC-1019 created",
+    "at": "2026-12-01T17:00:00.000"
+  },
+  {
+    "id": "act-245",
+    "ticketId": "tkt-019",
+    "actorId": "u-a02",
+    "kind": "assignment",
+    "message": "Assigned to Imran Qureshi",
+    "at": "2026-12-01T22:34:00.000"
+  },
+  {
+    "id": "act-246",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "assignment",
+    "message": "Imran Qureshi accepted the assignment",
+    "at": "2026-12-02T04:09:00.000"
+  },
+  {
+    "id": "act-247",
+    "ticketId": "tkt-019",
+    "actorId": "u-a02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 2 Dec, 3:18 PM",
+    "at": "2026-12-02T09:44:00.000"
+  },
+  {
+    "id": "act-248",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Imran Qureshi started travel to site",
+    "at": "2026-12-02T15:18:00.000"
+  },
+  {
+    "id": "act-249",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Imran Qureshi arrived on site",
+    "at": "2026-12-02T20:53:00.000"
+  },
+  {
+    "id": "act-250",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-12-03T02:23:00.000"
+  },
+  {
+    "id": "act-251",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-12-03T02:28:00.000"
+  },
+  {
+    "id": "act-252",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Testing started",
+    "at": "2026-12-03T07:58:00.000"
+  },
+  {
+    "id": "act-253",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "work",
+    "message": "Repair completed",
+    "at": "2026-12-03T08:03:00.000"
+  },
+  {
+    "id": "act-254",
+    "ticketId": "tkt-019",
+    "actorId": "u-a02",
+    "kind": "estimate",
+    "message": "Estimate EST-0007 sent for approval",
+    "at": "2026-12-01T18:30:00.000"
+  },
+  {
+    "id": "act-255",
+    "ticketId": "tkt-019",
+    "actorId": "u-c06",
+    "kind": "estimate",
+    "message": "Estimate EST-0007 approved by client",
+    "at": "2026-12-01T20:00:00.000"
+  },
+  {
+    "id": "act-256",
+    "ticketId": "tkt-020",
+    "actorId": "u-c07",
+    "kind": "created",
+    "message": "Ticket FC-1020 created",
+    "at": "2026-12-02T03:00:00.000"
+  },
+  {
+    "id": "act-257",
+    "ticketId": "tkt-020",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Farhan Sheikh",
+    "at": "2026-12-02T07:48:00.000"
+  },
+  {
+    "id": "act-258",
+    "ticketId": "tkt-020",
+    "actorId": "u-t02",
+    "kind": "assignment",
+    "message": "Farhan Sheikh accepted the assignment",
+    "at": "2026-12-02T12:36:00.000"
+  },
+  {
+    "id": "act-259",
+    "ticketId": "tkt-020",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 2 Dec, 10:13 PM",
+    "at": "2026-12-02T17:25:00.000"
+  },
+  {
+    "id": "act-260",
+    "ticketId": "tkt-020",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh started travel to site",
+    "at": "2026-12-02T22:13:00.000"
+  },
+  {
+    "id": "act-261",
+    "ticketId": "tkt-020",
+    "actorId": "u-t02",
+    "kind": "statusChange",
+    "message": "Farhan Sheikh arrived on site",
+    "at": "2026-12-03T03:01:00.000"
+  },
+  {
+    "id": "act-262",
+    "ticketId": "tkt-020",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-12-03T07:45:00.000"
+  },
+  {
+    "id": "act-263",
+    "ticketId": "tkt-020",
+    "actorId": "u-t02",
+    "kind": "work",
+    "message": "Repair started",
+    "at": "2026-12-03T07:50:00.000"
+  },
+  {
+    "id": "act-264",
+    "ticketId": "tkt-020",
+    "actorId": "u-m01",
+    "kind": "estimate",
+    "message": "Estimate EST-0008 sent for approval",
+    "at": "2026-12-02T04:30:00.000"
+  },
+  {
+    "id": "act-265",
+    "ticketId": "tkt-020",
+    "actorId": "u-c07",
+    "kind": "estimate",
+    "message": "Estimate EST-0008 approved by client",
+    "at": "2026-12-02T06:00:00.000"
+  },
+  {
+    "id": "act-266",
+    "ticketId": "tkt-021",
+    "actorId": "u-c03",
+    "kind": "created",
+    "message": "Ticket FC-1021 created",
+    "at": "2026-12-02T07:00:00.000"
+  },
+  {
+    "id": "act-267",
+    "ticketId": "tkt-021",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Lakshmi Reddy",
+    "at": "2026-12-02T11:55:00.000"
+  },
+  {
+    "id": "act-268",
+    "ticketId": "tkt-021",
+    "actorId": "u-t03",
+    "kind": "assignment",
+    "message": "Lakshmi Reddy accepted the assignment",
+    "at": "2026-12-02T16:50:00.000"
+  },
+  {
+    "id": "act-269",
+    "ticketId": "tkt-021",
+    "actorId": "u-s01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 3 Dec, 2:41 AM",
+    "at": "2026-12-02T21:46:00.000"
+  },
+  {
+    "id": "act-270",
+    "ticketId": "tkt-021",
+    "actorId": "u-t03",
+    "kind": "statusChange",
+    "message": "Lakshmi Reddy started travel to site",
+    "at": "2026-12-03T02:41:00.000"
+  },
+  {
+    "id": "act-271",
+    "ticketId": "tkt-021",
+    "actorId": "u-t03",
+    "kind": "statusChange",
+    "message": "Lakshmi Reddy arrived on site",
+    "at": "2026-12-03T07:37:00.000"
+  },
+  {
+    "id": "act-272",
+    "ticketId": "tkt-021",
+    "actorId": "u-s01",
+    "kind": "estimate",
+    "message": "Estimate EST-0009 sent for approval",
+    "at": "2026-12-02T08:30:00.000"
+  },
+  {
+    "id": "act-273",
+    "ticketId": "tkt-021",
+    "actorId": "u-c03",
+    "kind": "estimate",
+    "message": "Estimate EST-0009 approved by client",
+    "at": "2026-12-02T10:00:00.000"
+  },
+  {
+    "id": "act-274",
+    "ticketId": "tkt-022",
+    "actorId": "u-c02",
+    "kind": "created",
+    "message": "Ticket FC-1022 created",
+    "at": "2026-12-02T15:00:00.000"
+  },
+  {
+    "id": "act-275",
+    "ticketId": "tkt-022",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-12-02T19:23:00.000"
+  },
+  {
+    "id": "act-276",
+    "ticketId": "tkt-022",
+    "actorId": "u-t01",
+    "kind": "assignment",
+    "message": "Amit Desai accepted the assignment",
+    "at": "2026-12-02T23:47:00.000"
+  },
+  {
+    "id": "act-277",
+    "ticketId": "tkt-022",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 3 Dec, 8:34 AM",
+    "at": "2026-12-03T04:10:00.000"
+  },
+  {
+    "id": "act-278",
+    "ticketId": "tkt-022",
+    "actorId": "u-t01",
+    "kind": "statusChange",
+    "message": "Amit Desai started travel to site",
+    "at": "2026-12-03T08:34:00.000"
+  },
+  {
+    "id": "act-279",
+    "ticketId": "tkt-022",
+    "actorId": "u-m01",
+    "kind": "estimate",
+    "message": "Estimate EST-0010 sent for approval",
+    "at": "2026-12-02T16:30:00.000"
+  },
+  {
+    "id": "act-280",
+    "ticketId": "tkt-023",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1023 created",
+    "at": "2026-12-02T03:00:00.000"
+  },
+  {
+    "id": "act-281",
+    "ticketId": "tkt-023",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-12-02T12:47:00.000"
+  },
+  {
+    "id": "act-282",
+    "ticketId": "tkt-023",
+    "actorId": "u-t01",
+    "kind": "assignment",
+    "message": "Amit Desai accepted the assignment",
+    "at": "2026-12-02T22:34:00.000"
+  },
+  {
+    "id": "act-283",
+    "ticketId": "tkt-023",
+    "actorId": "u-m01",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 4 Dec, 2:00 PM",
+    "at": "2026-12-03T08:21:00.000"
+  },
+  {
+    "id": "act-284",
+    "ticketId": "tkt-023",
+    "actorId": "u-m01",
+    "kind": "estimate",
+    "message": "Estimate EST-0011 sent for approval",
+    "at": "2026-12-02T04:30:00.000"
+  },
+  {
+    "id": "act-285",
+    "ticketId": "tkt-024",
+    "actorId": "u-a02",
+    "kind": "created",
+    "message": "Ticket FC-1024 created",
+    "at": "2026-12-02T13:00:00.000"
+  },
+  {
+    "id": "act-286",
+    "ticketId": "tkt-024",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Pooja Joshi",
+    "at": "2026-12-02T22:34:00.000"
+  },
+  {
+    "id": "act-287",
+    "ticketId": "tkt-024",
+    "actorId": "u-t05",
+    "kind": "assignment",
+    "message": "Pooja Joshi accepted the assignment",
+    "at": "2026-12-03T08:08:00.000"
+  },
+  {
+    "id": "act-288",
+    "ticketId": "tkt-024",
+    "actorId": "u-s01",
+    "kind": "estimate",
+    "message": "Estimate EST-0012 sent for approval",
+    "at": "2026-12-02T14:30:00.000"
+  },
+  {
+    "id": "act-289",
+    "ticketId": "tkt-025",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1025 created",
+    "at": "2026-12-02T21:00:00.000"
+  },
+  {
+    "id": "act-290",
+    "ticketId": "tkt-025",
+    "actorId": "u-m01",
+    "kind": "assignment",
+    "message": "Assigned to Amit Desai",
+    "at": "2026-12-03T07:55:00.000"
+  },
+  {
+    "id": "act-291",
+    "ticketId": "tkt-025",
+    "actorId": "u-t05",
+    "kind": "assignment",
+    "message": "Pooja Joshi declined the assignment: Unavailable – committed to another urgent job",
+    "at": "2026-12-03T07:35:00.000"
+  },
+  {
+    "id": "act-292",
+    "ticketId": "tkt-026",
+    "actorId": "u-c05",
+    "kind": "created",
+    "message": "Ticket FC-1026 created",
+    "at": "2026-12-02T23:00:00.000"
+  },
+  {
+    "id": "act-293",
+    "ticketId": "tkt-026",
+    "actorId": "u-m02",
+    "kind": "assignment",
+    "message": "Assigned to Deepak Rao",
+    "at": "2026-12-03T00:44:00.000"
+  },
+  {
+    "id": "act-294",
+    "ticketId": "tkt-026",
+    "actorId": "u-t07",
+    "kind": "assignment",
+    "message": "Deepak Rao accepted the assignment",
+    "at": "2026-12-03T02:28:00.000"
+  },
+  {
+    "id": "act-295",
+    "ticketId": "tkt-026",
+    "actorId": "u-m02",
+    "kind": "scheduling",
+    "message": "Visit scheduled for 3 Dec, 5:57 AM",
+    "at": "2026-12-03T04:13:00.000"
+  },
+  {
+    "id": "act-296",
+    "ticketId": "tkt-026",
+    "actorId": "u-t07",
+    "kind": "statusChange",
+    "message": "Deepak Rao started travel to site",
+    "at": "2026-12-03T05:57:00.000"
+  },
+  {
+    "id": "act-297",
+    "ticketId": "tkt-026",
+    "actorId": "u-t07",
+    "kind": "statusChange",
+    "message": "Deepak Rao arrived on site",
+    "at": "2026-12-03T07:42:00.000"
+  },
+  {
+    "id": "act-298",
+    "ticketId": "tkt-026",
+    "actorId": "u-t07",
+    "kind": "work",
+    "message": "Inspection started",
+    "at": "2026-12-03T07:42:00.000"
+  },
+  {
+    "id": "act-299",
+    "ticketId": "tkt-027",
+    "actorId": "u-c06",
+    "kind": "created",
+    "message": "Ticket FC-1027 created",
+    "at": "2026-12-03T00:00:00.000"
+  },
+  {
+    "id": "act-300",
+    "ticketId": "tkt-027",
+    "actorId": "u-s01",
+    "kind": "assignment",
+    "message": "Assigned to Imran Qureshi",
+    "at": "2026-12-03T01:00:00.000"
+  },
+  {
+    "id": "act-301",
+    "ticketId": "tkt-027",
+    "actorId": "u-t06",
+    "kind": "assignment",
+    "message": "Imran Qureshi declined the assignment: Unavailable – committed to another urgent job",
+    "at": "2026-12-03T01:25:00.000"
+  },
+  {
+    "id": "act-302",
+    "ticketId": "tkt-027",
+    "actorId": "u-t06",
+    "kind": "statusChange",
+    "message": "Status changed to Open",
+    "at": "2026-12-03T01:25:00.000"
+  },
+  {
+    "id": "act-303",
+    "ticketId": "tkt-028",
+    "actorId": "u-c04",
+    "kind": "created",
+    "message": "Ticket FC-1028 created",
+    "at": "2026-12-02T23:00:00.000"
+  },
+  {
+    "id": "act-304",
+    "ticketId": "tkt-028",
+    "actorId": "u-s01",
+    "kind": "escalation",
+    "message": "Escalated: safety risk reported – possible battery swelling",
+    "at": "2026-12-02T23:45:00.000"
+  },
+  {
+    "id": "act-305",
+    "ticketId": "tkt-029",
+    "actorId": "u-c01",
+    "kind": "created",
+    "message": "Ticket FC-1029 created",
+    "at": "2026-12-03T06:00:00.000"
+  },
+  {
+    "id": "act-306",
+    "ticketId": "tkt-030",
+    "actorId": "u-c02",
+    "kind": "created",
+    "message": "Ticket FC-1030 created",
+    "at": "2026-12-02T19:00:00.000"
+  },
+  {
+    "id": "act-307",
+    "ticketId": "tkt-030",
+    "actorId": "u-c02",
+    "kind": "statusChange",
+    "message": "Ticket cancelled: issue resolved by site electrician",
+    "at": "2026-12-02T23:00:00.000"
+  },
+  {
+    "id": "act-308",
+    "ticketId": "tkt-001",
+    "actorId": "u-c01",
+    "kind": "payment",
+    "message": "Payment of ₹3,481.00 received (DEMO-TXN-1001)",
+    "at": "2026-11-06T15:36:00.000"
+  },
+  {
+    "id": "act-309",
+    "ticketId": "tkt-001",
+    "actorId": "u-c01",
+    "kind": "payment",
+    "message": "Payment of ₹3,481.00 received (DEMO-TXN-1002)",
+    "at": "2026-11-08T15:36:00.000"
+  },
+  {
+    "id": "act-310",
+    "ticketId": "tkt-002",
+    "actorId": "u-c02",
+    "kind": "payment",
+    "message": "Payment of ₹5,196.72 received (DEMO-TXN-1003)",
+    "at": "2026-11-10T02:00:00.000"
+  },
+  {
+    "id": "act-311",
+    "ticketId": "tkt-002",
+    "actorId": "u-c02",
+    "kind": "payment",
+    "message": "Payment of ₹3,464.48 received (DEMO-TXN-1004)",
+    "at": "2026-11-12T02:00:00.000"
+  },
+  {
+    "id": "act-312",
+    "ticketId": "tkt-003",
+    "actorId": "u-c03",
+    "kind": "payment",
+    "message": "Payment attempt of ₹9,440.00 failed (DEMO)",
+    "at": "2026-11-10T00:48:00.000"
+  },
+  {
+    "id": "act-313",
+    "ticketId": "tkt-003",
+    "actorId": "u-c03",
+    "kind": "payment",
+    "message": "Payment of ₹9,440.00 received (DEMO-TXN-1006)",
+    "at": "2026-11-12T00:48:00.000"
+  },
+  {
+    "id": "act-314",
+    "ticketId": "tkt-004",
+    "actorId": "u-c04",
+    "kind": "payment",
+    "message": "Payment attempt of ₹25,960.00 failed (DEMO)",
+    "at": "2026-11-10T14:00:00.000"
+  },
+  {
+    "id": "act-315",
+    "ticketId": "tkt-004",
+    "actorId": "u-c04",
+    "kind": "payment",
+    "message": "Payment of ₹25,960.00 received (DEMO-TXN-1008)",
+    "at": "2026-11-12T14:00:00.000"
+  },
+  {
+    "id": "act-316",
+    "ticketId": "tkt-005",
+    "actorId": "u-c05",
+    "kind": "payment",
+    "message": "Payment of ₹6,112.40 received (DEMO-TXN-1009)",
+    "at": "2026-11-13T03:12:00.000"
+  },
+  {
+    "id": "act-317",
+    "ticketId": "tkt-006",
+    "actorId": "u-c01",
+    "kind": "payment",
+    "message": "Payment of ₹15,222.00 received (DEMO-TXN-1010)",
+    "at": "2026-11-12T21:12:00.000"
+  },
+  {
+    "id": "act-318",
+    "ticketId": "tkt-007",
+    "actorId": "u-c06",
+    "kind": "payment",
+    "message": "Payment of ₹8,118.40 received (DEMO-TXN-1011)",
+    "at": "2026-11-15T20:00:00.000"
+  },
+  {
+    "id": "act-319",
+    "ticketId": "tkt-007",
+    "actorId": "u-c06",
+    "kind": "payment",
+    "message": "Payment of ₹12,177.60 received (DEMO-TXN-1012)",
+    "at": "2026-11-17T20:00:00.000"
+  },
+  {
+    "id": "act-320",
+    "ticketId": "tkt-008",
+    "actorId": "u-c07",
+    "kind": "payment",
+    "message": "Payment of ₹12,142.20 received (DEMO-TXN-1013)",
+    "at": "2026-11-13T23:36:00.000"
+  },
+  {
+    "id": "act-321",
+    "ticketId": "tkt-008",
+    "actorId": "u-c07",
+    "kind": "payment",
+    "message": "Payment of ₹5,203.80 received (DEMO-TXN-1014)",
+    "at": "2026-11-15T23:36:00.000"
+  },
+  {
+    "id": "act-322",
+    "ticketId": "tkt-009",
+    "actorId": "u-a02",
+    "kind": "payment",
+    "message": "Payment of ₹2,832.00 received (DEMO-TXN-1015)",
+    "at": "2026-11-17T12:48:00.000"
+  },
+  {
+    "id": "act-323",
+    "ticketId": "tkt-009",
+    "actorId": "u-a02",
+    "kind": "payment",
+    "message": "Payment attempt of ₹1,888.00 failed (DEMO)",
+    "at": "2026-11-19T12:48:00.000"
+  },
+  {
+    "id": "act-324",
+    "ticketId": "tkt-010",
+    "actorId": "u-c02",
+    "kind": "payment",
+    "message": "Advance of ₹2,000.00 applied (DEMO-TXN-1017)",
+    "at": "2026-11-20T02:00:00.000"
+  },
+  {
+    "id": "act-325",
+    "ticketId": "tkt-010",
+    "actorId": "u-c02",
+    "kind": "payment",
+    "message": "Payment of ₹2,301.00 received (DEMO-TXN-1018)",
+    "at": "2026-11-23T02:00:00.000"
+  },
+  {
+    "id": "act-326",
+    "ticketId": "tkt-011",
+    "actorId": "u-c04",
+    "kind": "payment",
+    "message": "Payment of ₹7,817.50 received (DEMO-TXN-1019)",
+    "at": "2026-11-19T12:48:00.000"
+  },
+  {
+    "id": "act-327",
+    "ticketId": "tkt-011",
+    "actorId": "u-c04",
+    "kind": "payment",
+    "message": "Payment attempt of ₹23,452.50 failed (DEMO)",
+    "at": "2026-11-21T12:48:00.000"
+  },
+  {
+    "id": "act-328",
+    "ticketId": "tkt-012",
+    "actorId": "u-c03",
+    "kind": "payment",
+    "message": "Payment of ₹6,112.40 received (DEMO-TXN-1021)",
+    "at": "2026-11-21T14:00:00.000"
+  },
+  {
+    "id": "act-329",
+    "ticketId": "tkt-013",
+    "actorId": "u-c05",
+    "kind": "payment",
+    "message": "Payment of ₹12,036.00 received (DEMO-TXN-1022)",
+    "at": "2026-11-21T05:36:00.000"
+  },
+  {
+    "id": "act-330",
+    "ticketId": "tkt-014",
+    "actorId": "u-c07",
+    "kind": "payment",
+    "message": "Advance of ₹3,000.00 applied (DEMO-TXN-1023)",
+    "at": "2026-11-20T11:36:00.000"
+  },
+  {
+    "id": "act-331",
+    "ticketId": "tkt-015",
+    "actorId": "u-c01",
+    "kind": "payment",
+    "message": "Payment attempt of ₹9,440.00 failed (DEMO)",
+    "at": "2026-11-25T00:48:00.000"
+  },
+  {
+    "id": "act-332",
+    "ticketId": "tkt-018",
+    "actorId": "u-c04",
+    "kind": "payment",
+    "message": "Advance of ₹10,000.00 received (DEMO-TXN-1026)",
+    "at": "2026-12-01T10:00:00.000"
+  },
+  {
+    "id": "act-333",
+    "ticketId": "tkt-019",
+    "actorId": "u-c06",
+    "kind": "payment",
+    "message": "Advance of ₹3,000.00 received (DEMO-TXN-1027)",
+    "at": "2026-12-01T22:00:00.000"
+  },
+  {
+    "id": "act-334",
+    "ticketId": "tkt-020",
+    "actorId": "u-c07",
+    "kind": "payment",
+    "message": "Advance of ₹5,000.00 received (DEMO-TXN-1028)",
+    "at": "2026-12-02T08:00:00.000"
+  },
+  {
+    "id": "act-335",
+    "ticketId": "tkt-022",
+    "actorId": "u-c02",
+    "kind": "payment",
+    "message": "Advance attempt of ₹1,500.00 failed (DEMO)",
+    "at": "2026-12-02T20:00:00.000"
+  },
+  {
+    "id": "act-336",
+    "ticketId": "tkt-023",
+    "actorId": "u-c01",
+    "kind": "payment",
+    "message": "Advance of ₹4,000.00 received (DEMO-TXN-1031)",
+    "at": "2026-12-02T08:00:00.000"
+  },
+  {
+    "id": "act-337",
+    "ticketId": "tkt-030",
+    "actorId": "u-c02",
+    "kind": "payment",
+    "message": "Advance of ₹2,500.00 received (DEMO-TXN-1032)",
+    "at": "2026-12-03T00:00:00.000"
+  },
+  {
+    "id": "act-338",
+    "ticketId": "tkt-012",
+    "actorId": "u-m01",
+    "kind": "payment",
+    "message": "Refund of ₹1,222.48 issued against DEMO-TXN-1021 (DEMO)",
+    "at": "2026-11-23T14:00:00.000"
+  },
+  {
+    "id": "act-339",
+    "ticketId": "tkt-013",
+    "actorId": "u-m02",
+    "kind": "payment",
+    "message": "Refund of ₹12,036.00 issued against DEMO-TXN-1022 (DEMO)",
+    "at": "2026-11-23T05:36:00.000"
+  },
+  {
+    "id": "act-340",
+    "ticketId": "tkt-030",
+    "actorId": "u-m01",
+    "kind": "payment",
+    "message": "Refund of ₹2,500.00 issued against DEMO-TXN-1032 (DEMO)",
+    "at": "2026-12-05T00:00:00.000"
+  },
+  {
+    "id": "act-341",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "rma",
+    "message": "RMA-0001 requested for 1 × Main control board (PVS)",
+    "at": "2026-12-02T18:02:00.000"
+  },
+  {
+    "id": "act-342",
+    "ticketId": "tkt-017",
+    "actorId": "u-t05",
+    "kind": "rma",
+    "message": "RMA-0002 requested for 1 × Wi-Fi datalogger stick",
+    "at": "2026-12-02T15:09:00.000"
+  },
+  {
+    "id": "act-343",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "rma",
+    "message": "RMA-0003 requested for 1 × BMS controller unit",
+    "at": "2026-12-02T14:25:00.000"
+  },
+  {
+    "id": "act-344",
+    "ticketId": "tkt-018",
+    "actorId": "u-s01",
+    "kind": "rma",
+    "message": "RMA-0003 approved",
+    "at": "2026-12-02T16:25:00.000"
+  },
+  {
+    "id": "act-345",
+    "ticketId": "tkt-019",
+    "actorId": "u-t06",
+    "kind": "rma",
+    "message": "RMA-0004 requested for 1 × EV charger contactor 32 A",
+    "at": "2026-12-02T18:22:00.000"
+  },
+  {
+    "id": "act-346",
+    "ticketId": "tkt-020",
+    "actorId": "u-t02",
+    "kind": "rma",
+    "message": "RMA-0005 requested for 2 × Cooling fan assembly (PVS-100)",
+    "at": "2026-12-02T21:44:00.000"
+  },
+  {
+    "id": "act-347",
+    "ticketId": "tkt-020",
+    "actorId": "u-s01",
+    "kind": "rma",
+    "message": "RMA-0005 approved",
+    "at": "2026-12-02T23:44:00.000"
+  },
+  {
+    "id": "act-348",
+    "ticketId": "tkt-011",
+    "actorId": "u-t04",
+    "kind": "rma",
+    "message": "RMA-0006 requested for 1 × BMS controller unit",
+    "at": "2026-11-17T17:19:00.000"
+  },
+  {
+    "id": "act-349",
+    "ticketId": "tkt-011",
+    "actorId": "u-s01",
+    "kind": "rma",
+    "message": "RMA-0006 approved",
+    "at": "2026-11-17T19:19:00.000"
+  },
+  {
+    "id": "act-350",
+    "ticketId": "tkt-014",
+    "actorId": "u-t07",
+    "kind": "rma",
+    "message": "RMA-0007 requested for 1 × EV charger contactor 32 A",
+    "at": "2026-11-20T07:14:00.000"
+  },
+  {
+    "id": "act-351",
+    "ticketId": "tkt-014",
+    "actorId": "u-s01",
+    "kind": "rma",
+    "message": "RMA-0007 approved",
+    "at": "2026-11-20T09:14:00.000"
+  },
+  {
+    "id": "act-352",
+    "ticketId": "tkt-008",
+    "actorId": "u-t02",
+    "kind": "rma",
+    "message": "RMA-0008 requested for 1 × DC disconnect switch 1000 V",
+    "at": "2026-11-12T19:14:00.000"
+  },
+  {
+    "id": "act-353",
+    "ticketId": "tkt-008",
+    "actorId": "u-s01",
+    "kind": "rma",
+    "message": "RMA-0008 rejected",
+    "at": "2026-11-12T21:14:00.000"
+  },
+  {
+    "id": "act-354",
+    "ticketId": "tkt-001",
+    "actorId": "u-c01",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (4.8 / 5)",
+    "at": "2026-11-05T18:43:00.000"
+  },
+  {
+    "id": "act-355",
+    "ticketId": "tkt-002",
+    "actorId": "u-c02",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (4.0 / 5)",
+    "at": "2026-11-09T05:14:00.000"
+  },
+  {
+    "id": "act-356",
+    "ticketId": "tkt-003",
+    "actorId": "u-c03",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (5.0 / 5)",
+    "at": "2026-11-09T04:09:00.000"
+  },
+  {
+    "id": "act-357",
+    "ticketId": "tkt-004",
+    "actorId": "u-c04",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (4.0 / 5)",
+    "at": "2026-11-09T17:28:00.000"
+  },
+  {
+    "id": "act-358",
+    "ticketId": "tkt-005",
+    "actorId": "u-c05",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (4.8 / 5)",
+    "at": "2026-11-12T06:47:00.000"
+  },
+  {
+    "id": "act-359",
+    "ticketId": "tkt-006",
+    "actorId": "u-c01",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (3.3 / 5)",
+    "at": "2026-11-12T00:54:00.000"
+  },
+  {
+    "id": "act-360",
+    "ticketId": "tkt-007",
+    "actorId": "u-c06",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (5.0 / 5)",
+    "at": "2026-11-14T23:49:00.000"
+  },
+  {
+    "id": "act-361",
+    "ticketId": "tkt-008",
+    "actorId": "u-c07",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (4.3 / 5)",
+    "at": "2026-11-13T03:32:00.000"
+  },
+  {
+    "id": "act-362",
+    "ticketId": "tkt-009",
+    "actorId": "u-a02",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (3.8 / 5)",
+    "at": "2026-11-16T16:51:00.000"
+  },
+  {
+    "id": "act-363",
+    "ticketId": "tkt-010",
+    "actorId": "u-c02",
+    "kind": "feedback",
+    "message": "Customer feedback submitted (4.8 / 5)",
+    "at": "2026-11-20T06:10:00.000"
+  },
+  {
+    "id": "act-364",
+    "ticketId": "tkt-018",
+    "actorId": "u-c04",
+    "kind": "call",
+    "message": "Video call FCM-0001 requested for 3 Dec, 7:20 AM",
+    "at": "2026-12-03T04:20:00.000"
+  },
+  {
+    "id": "act-365",
+    "ticketId": "tkt-018",
+    "actorId": "u-t04",
+    "kind": "call",
+    "message": "Video call FCM-0001 ended (5 min)",
+    "at": "2026-12-03T07:24:12.000"
+  },
+  {
+    "id": "act-366",
+    "ticketId": "tkt-020",
+    "actorId": "u-c07",
+    "kind": "call",
+    "message": "Video call FCM-0002 requested for 3 Dec, 3:00 PM",
+    "at": "2026-12-03T12:00:00.000"
+  },
+  {
+    "id": "act-367",
+    "ticketId": "tkt-021",
+    "actorId": "u-c03",
+    "kind": "call",
+    "message": "Video call FCM-0003 requested for 4 Dec, 11:00 AM",
+    "at": "2026-12-04T08:00:00.000"
+  },
+  {
+    "id": "act-368",
+    "ticketId": "tkt-016",
+    "actorId": "u-c01",
+    "kind": "call",
+    "message": "Video call FCM-0004 requested for 2 Dec, 3:00 AM",
+    "at": "2026-12-02T00:00:00.000"
+  },
+  {
+    "id": "act-369",
+    "ticketId": "tkt-016",
+    "actorId": "u-t01",
+    "kind": "call",
+    "message": "Video call FCM-0004 ended (9 min)",
+    "at": "2026-12-02T03:09:00.000"
+  },
+  {
+    "id": "act-370",
+    "ticketId": "tkt-025",
+    "actorId": "u-c01",
+    "kind": "call",
+    "message": "Video call FCM-0005 requested for 3 Dec, 5:00 AM",
+    "at": "2026-12-03T02:00:00.000"
+  }
+]
